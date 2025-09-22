@@ -1,0 +1,126 @@
+CÓDIGO INTERNO;DESCRIÇÃO;TECNOLOGIA;QUANTIDADE;S/N MATERIAL 1 ;S/N MATERIAL 2 ;OBS
+OF000182;Cabeçote de impressão SKP 16/130 RPS 2.0;DOD;1;38404499;;RETIRADO
+OF000045;Cabeçote de impressão SKP 16/130 RPS;DOD;1;29407500;;OK
+OF000325;Cabeçote de impressão SKP 16/130 2.0;DOD;1;38403964;;RETIRADO MANUTENÇÃO
+OF000008;Cabeçote de impressão SKP 16/180;DOD;2;37419930;0039406074;RETIRADO 06/03/2025
+OF000023;Cabeçote de impressão SKP 7/130 ;DOD;2;26305232;0026305230;OK
+OF000250;Cabeçote de impressão SKP 32/130  2.0;DOD;1;210700000036;;OK
+OF000217;Cabeçote de impressão SK 16/130;DOD;1;29407610;;RETIRADO
+OF000024;Cabeçote de impressão SKP 32/180;DOD;1;3045915;;RETIRADO MANUTENÇÃO
+OF000251;Cabeçote de impressão SK 16/180 ;DOD;1;34400646;;OK
+OF000041;Cabeçote de impressão SKP 16/130;DOD;1;24100000001;;RETIRADO PARA EMPRESTIMO
+OF000220;Cabeçote de impressão SK 16/080 ;DOD;1;27401979;;RETIRADO PARA REGULAGEM
+OF000252;Fonte de alimentação SV-LK;LK32;2;3298909;0033981144;OK
+OF000222;Unidade de tinta pneumática TV-F 2L;DOD;2;;;OK
+OF000134;Unidade de tinta pneumática TV-E 230V;DOD/EDC;1;;;OK
+OF000166;Unidade de tinta Elétrica TV- LC 230V;DOD;2;;;OK
+OF000040;"	Unidade de tinta pigmentada TV-PP 2L RPS (230V - 56/60Hz)";DOD;2;34902050;2695054;RETIRADO DEMO
+OF000204;Controlador SG/EDC-S;DOD;1;3417024;;OK
+OF000302;Mesa de demonstração para REA JET HR;HR;1;;;OK
+OF000396;Controlador REA JET GK 2.0 PA - Bloco de pallets;GK;1;20070035;;OK
+OF000014;Teclado ST - S200C;DOD;1;20202718;;OK
+OF000258;Controlador LC SGT 1/16;LC;1;31703095;;OK
+OF000254;Controlador EDS;EDS/EDC;1;26105533;;OK
+OF000140;Cabeçote de impressão ReaJet HR;HR;4;;;OK
+OF000159;Cabeçote de impressão SKP 1/130;EDS/EDC;1;28502974;;OK
+OF000203;Cabeçote de impressão SKP 1/130 RPS;EDS/EDC;1;34504387;;OK
+OF000221;Cabo para sensor e encoder PS/DG, 10m;LC;1;;;RETIRADO DEMO
+0F000270;Sinalizador luminoso com 3 Leds;Diversos;1;;;OK
+OF000293;Placa I/O;Diversos;1;;;OK
+OF000243;Suporte pantográfico HR - 300mm;HR;1;;;OK
+0F000356;Suporte pantográfico HR - 600mm;HR;1;;;OK
+0F000357;Suporte pantográfico HR para trabalhos pesados 300mm;HR;1;;;OK
+OF000245;Módulo I/O ;Diversos;2;;;OK
+OF000237;Cabo para conexão I/O aberto para sistemas REA JET HR/STF-3 (6m);Diversos;6;;;RETIRADO DEMO
+OF000360;"	Cabo extensor I/O M16 14p macho-femea, 3m - Universal 2.0";Diversos;1;;;RETIRADO
+OF000346;Torre luminosa de sinalização vermeLha 24V;Diversos;1;;;OK
+OF000223;Sensor Fotoelétrico circ. Detec. HR/CL/FL/EDC/DOD;Diversos;4;;;OK
+OF000228;Suporte articulado para controlador REA JET - D=30mm, com base fixa, base articulada e tubo;Diversos;1;;;OK
+OF000152;Elemento tensionador para encoder;Diversos;1;;;OK
+0F000135;Sensor Fotoelétrico circular M18 - Sick;Diversos;2;;;OK
+OF000267;Cabo para encoder com conector M23, 10m;Diversos;1;;;OK
+OF000264;Elemento de fixação do sensor circular M18;Diversos;1;;;OK
+OF000266;Cabo para encoder com conector M23, 3m;Diversos;1;;;OK
+OF000080;Cabo para encoder com conector M23, 6m;Diversos;3;;;OK 1
+OF000355;Roldana para encoder C=106mm,eixo 7mm;Diversos;1;;;OK
+OF000303;Suporte para encoder REA JET, por contato direto com mola. Nacional;Diversos;4;;;OK
+OF000078;Controlador REA JET HR PRO 2K ST;HR;1;1308010-7;;OK
+OF000308;Reservatório MDB 4.5L, Agitador;ST;1;;;OK
+OF000082;Encoder DG5000 com conector M23 - Eixo de 7mm;Diversos;2;;;RETIRADO 1
+OF000196;Suporte reto para Encoder DG 3000 / 5000;Diversos;5;;;OK
+OF000361;Roldana para encoder REAJET C=200mm Eixo 7mm (Nacional);Diversos;3;;;RETIRADO 1
+OF000339;Roldana para encoder REA JET (Hytrel resistente) C=200mm, eixo 7mm;Diversos;1;;;OK
+OF000358;Roldana para encoder sick C=200mm, eixo 10mm;Diversos;1;;;OK
+OF000233;Encoder DG 5000 com cabo, sem suporte ;Diversos;2;;;OK
+PC001616;Cabo de Alimentação 5m ;Diversos;1;;;OK
+OF000397;Suporte de mola para encoder com flange de amortecimento;Diversos;1;;;RETIRADO DEMO
+OF000333;Suporte para Encoder com Ajuste por Mola e Transmissão por Correia Sincronizada com Polia ø106mm com Suporte de Fixação;HR;1;;;OK
+OF000152;Elemento de pressão para encoder (Tensionador);HR;1;;;OK
+OF000136;Encoder DG 3000 REA JET ;Diversos;2;;;RETIRADO 1 -DEMO
+OF000256;Cabo para cominicação serial, 3m ;EDC;1;;;OK
+OF000359;Cabo extensor de sensor M8 4 pinos, 2m;Diversos;2;;;OK
+PC000861;Encoder de Eixo SE 5000 c/ suporte reto;Diversos;1;;;OK
+OF000180;Suporte de mola p/ encoder com transmissão p/ trabalhos pesados;Diversos;1;;;OK
+OF000354;Suporte compensador de distância p/ cabeçote de impressão SK16, 600mm;DOD;1;;;RETIRADO
+OF000281;Cabo ethernet, M12-RJ45 8p, 5m REA JET GK 2.0;DOD/FL/CL;3;;;OK
+OF000231;Cabo híbrido, 5m;DOD/GK;1;;;OK
+OF000345;Cabo para sensor M8 - M12 sensor circular  0,5m;Diversos;1;;;OK
+OF000404;Sensor de Contraste Difuso;Diversos;1;;;OK
+OF000283;Tubo prolongador para lente - 100mm;CL;3;;;OK
+OF000205;Pistola de marcação REA JET SR-1-MM (0,5mm);ST;2;40549594;;*Ficou para uso em teste
+OF000409;Pistola de impressão REA JET SR-1-MM (0,3mm);ST;1;26541867;;OK
+OF000372;Pistola de marcação spray SR-1-MM (1,5mm);ST;1;26540899;;OK
+OF000284;Tubo prolongador para lente - 60mm;CL;1;;;OK
+OF000285;Conexão 90° para lente;CL;1;;;OK
+OF000286;Proteção da lente;CL;1;;;OK
+OF000288;Lente f=100mm;CL ;1;;;OK
+OF000289;Lente f=300mm;CL ;1;;;OK
+OF000358;Roldana para encoder REAJET C=200mm Eixo 10mm;Diversos;1;;;OK
+OF000297;Placa lógica de segurança;CL ;1;;;OK
+OF000140;Cabeçote de impressão ReaJet HR;HR;1;;;Ficou para uso em teste
+OF000274;Placa frontal 4k - Versão longa (Cascata);HR;1;;;Ficou para uso em teste
+OF000371;Placa frontal linear para dois cabeçotes de impressão REA JET HR;HR;1;;;Ficou para uso em teste
+OF000282;Suporte de agrupamento ;HR;2;;;OK
+OF000240;Placa frontal para cabeçote 1K - Versão longa;HR;2;;;OK
+OF000273;Placa frontal para 2K - Versão longa (cascata);HR;2;;;OK
+OF000247;Cabo para cabeçote de impressão, 10m - conector reto;HR;1;;;RETIRADO dia 28/04/2025
+OF000081;Cabo para cabeçote de impressão, 3m - conector reto;HR;2;;;Ficou para uso em teste
+OF000405;Placa frontal para um cabeçote de impressão HR versão miniatura, S-4;HR;1;;;OK
+OF000275;Módulo manutenção GK 2.0;GK;2;2007001-7;2007003-1;OK
+OF000277;Cabeçote de impressão REA JET SKGK 384/128 2.0 versão fixa;GK;1;2008001-3;;OK
+OF000362;Cabeçote de impressão REA JET SKGK 768/256 2.0 versão fixa;GK;1;2008005-1;;OK
+OF000279;Suporte para unidade de tinha GK 2.0;GK;1;;;OK
+OF000280;Frasco para módulo de reparação GK 2.0;GK;2;;;OK
+OF000292;Kit tubulares D=20mm;Diversos;1;;;OK
+OF000226;Kit de suportes tubulares d=30mm, com 2x250mm, 2x500mm, 3xConexões 90°e bases de fixação (1x90° e 1x180°);Diversos;1;;;OK
+OF000199;Bico flat para pistola de marcação SR-1/SRM-1 0,8 - 1,0mm - 08B (Reposição);ST;2;;;OK
+OF000326;Cabo para cabeçote de impressão REA JET HR, 6m com conector 90°;HR;4;;;RETIRADO
+OF000310;Cabo para cabeçote de impressão REA JET HR, 3m com conector 90°;HR;1;;;OK
+OF000287;Suporte para regulador de pressão HR;;2;;;OK
+OF000159;Cabeçote de impressão SKP 1/130;EDS/EDC;1;28502974;;OK
+OF000203;Cabeçote de impressão SKP 1/130 RPS;EDS/EDC;1;34504387;;OK
+OF000221;Cabo para sensor e encoder PS/DG, 10m;LC;1;;;RETIRADO DEMO
+0F000270;Sinalizador luminoso com 3 Leds;Diversos;1;;;OK
+OF000293;Placa I/O;Diversos;1;;;OK
+OF000243;Suporte pantográfico HR - 300mm;HR;1;;;OK
+0F000356;Suporte pantográfico HR - 600mm;HR;1;;;OK
+0F000357;Suporte pantográfico HR para trabalhos pesados 300mm;HR;1;;;OK
+OF000245;Módulo I/O ;Diversos;2;;;OK
+OF000237;Cabo para conexão I/O aberto para sistemas REA JET HR/STF-3 (6m);Diversos;6;;;RETIRADO DEMO
+OF000360;"	Cabo extensor I/O M16 14p macho-femea, 3m - Universal 2.0";Diversos;1;;;RETIRADO
+OF000346;Torre luminosa de sinalização vermeLha 24V;Diversos;1;;;OK
+OF000223;Sensor Fotoelétrico circ. Detec. HR/CL/FL/EDC/DOD;Diversos;4;;;OK
+OF000228;Suporte articulado para controlador REA JET - D=30mm, com base fixa, base articulada e tubo;Diversos;1;;;OK
+OF000152;Elemento tensionador para encoder;Diversos;1;;;OK
+0F000135;Sensor Fotoelétrico circular M18 - Sick;Diversos;2;;;OK
+OF000267;Cabo para encoder com conector M23, 10m;Diversos;1;;;OK
+OF000264;Elemento de fixação do sensor circular M18;Diversos;1;;;OK
+OF000266;Cabo para encoder com conector M23, 3m;Diversos;1;;;OK
+OF000080;Cabo para encoder com conector M23, 6m;Diversos;3;;;OK 1
+OF000355;Roldana para encoder C=106mm,eixo 7mm;Diversos;1;;;OK
+OF000303;Suporte para encoder REA JET, por contato direto com mola. Nacional;Diversos;4;;;OK
+OF000078;Controlador REA JET HR PRO 2K ST;HR;1;1308010-7;;OK
+OF000308;Reservatório MDB 4.5L, Agitador;ST;1;;;OK
+OF000082;Encoder DG5000 com conector M23 - Eixo de 7mm;Diversos;2;;;RETIRADO 1
+OF000196;Suporte reto para Encoder DG 3000 / 5000;Diversos;5;;;OK
+OF000361;Roldana para encoder REAJET C=200mm Eixo 7mm (Nacional);Diversos;3;;;RETIRADO 1
