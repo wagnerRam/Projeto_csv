@@ -5,31 +5,46 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>REA-PI Webserver</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #f8f9fa;
+    }
+    .card {
+      border: none;
+      border-radius: 10px;
+    }
+    .container {
+      max-width: 900px;
+    }
+  </style>
 </head>
 
-<body class="bg-dark text-white">
+<body class="text-dark">
   <div class="container py-5">
-    <h2 class="text-center mb-4">REA-PI Webserver</h2>
+    <h2 class="text-center mb-5 fw-bold">REA-PI Webserver</h2>
 
-    <!-- IP do Equipamento -->
-    <div class="card bg-secondary p-4 shadow mb-4">
-      <h5>Conexão</h5>
-      <div class="row g-3 align-items-center">
+    <!-- Seção de Conexão -->
+    <div class="card p-4 shadow-sm mb-4">
+      <h5 class="mb-3">Conexão</h5>
+      <div class="row g-3 align-items-end">
         <div class="col-md-6">
           <label for="ip" class="form-label">IP do Equipamento</label>
           <input type="text" class="form-control" id="ip" placeholder="Ex: 192.168.0.100">
         </div>
-        <div class="col-md-6 d-flex align-items-end gap-2">
-          <button class="btn btn-success w-100">Conectar</button>
-          <button class="btn btn-warning w-100">Reconectar</button>
+        <div class="col-md-6">
+          <label class="form-label d-block">&nbsp;</label>
+          <div class="d-flex gap-2">
+            <button id="btnConnect" class="btn btn-outline-secondary w-100">Conectar</button>
+            <button id="btnReconnect" class="btn btn-outline-secondary w-100">Reconectar</button>
+          </div>
         </div>
       </div>
     </div>
 
-    <!-- CSV e Coluna -->
-    <div class="card bg-secondary p-4 shadow mb-4">
-      <h5>Arquivo CSV</h5>
-      <div class="row g-3 align-items-center">
+    <!-- Seção CSV -->
+    <div class="card p-4 shadow-sm mb-4">
+      <h5 class="mb-3">Arquivo CSV</h5>
+      <div class="row g-3 align-items-end">
         <div class="col-md-6">
           <label for="csv" class="form-label">Selecionar CSV</label>
           <input type="file" class="form-control" id="csv" accept=".csv">
@@ -40,27 +55,91 @@
         </div>
       </div>
       <div class="mt-3 text-center">
-        <button class="btn btn-primary px-5">Enviar CSV</button>
+        <button id="btnSendCSV" class="btn btn-outline-secondary px-4">Enviar CSV</button>
       </div>
     </div>
 
-    <!-- Comandos -->
-    <div class="card bg-secondary p-4 shadow mb-4">
-      <h5>Controle do Job</h5>
-      <div class="d-flex justify-content-center gap-3">
-        <button class="btn btn-success px-5">Start Job</button>
-        <button class="btn btn-danger px-5">Stop Job</button>
+    <!-- Seção Controle -->
+    <div class="card p-4 shadow-sm mb-4">
+      <h5 class="mb-3">Controle do Job</h5>
+      <div class="d-flex justify-content-center gap-3 flex-wrap">
+        <button id="btnStart" class="btn btn-outline-secondary px-4">Start Job</button>
+        <button id="btnStop" class="btn btn-outline-secondary px-4">Stop Job</button>
+        <button id="btnComparar" class="btn btn-outline-secondary px-4">Comparar Leitura</button>
+        <button id="btnCapturar" class="btn btn-outline-secondary px-4">Capturar Códigos (OpenCV)</button>
       </div>
     </div>
 
-    <!-- Área de Status -->
-    <div class="card bg-light text-dark p-3 shadow">
-      <h5>Status</h5>
-      <div id="statusBox" style="min-height: 120px;">Aguardando ação...</div>
+    <!-- Status -->
+    <div class="card p-4 shadow-sm">
+      <h5 class="mb-3">Status</h5>
+      <div id="statusBox" class="border rounded p-3 bg-white" style="min-height: 100px;">
+        Aguardando ação...
+      </div>
     </div>
-
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    const statusBox = document.getElementById("statusBox");
+
+    // Atualiza o texto de status
+    function updateStatus(text) {
+      statusBox.innerText = text;
+    }
+
+    // Envia requisições para o Flask
+    async function sendRequest(url, data = {}) {
+      try {
+        const formData = new FormData();
+        for (const key in data) formData.append(key, data[key]);
+
+        const response = await fetch(url, { method: 'POST', body: formData });
+        const result = await response.json();
+        updateStatus(result.status);
+      } catch (error) {
+        updateStatus('Erro na comunicação com o servidor.');
+        console.error(error);
+      }
+    }
+
+    // Ações dos botões
+    document.getElementById("btnConnect").addEventListener("click", () => {
+      const ip = document.getElementById("ip").value;
+      if (!ip) return updateStatus("Informe o IP do equipamento.");
+      sendRequest("/connect", { ip });
+    });
+
+    document.getElementById("btnReconnect").addEventListener("click", () => {
+      sendRequest("/reconnect");
+    });
+
+    document.getElementById("btnSendCSV").addEventListener("click", () => {
+      const csvFile = document.getElementById("csv").files[0];
+      const coluna = document.getElementById("coluna").value;
+      if (!csvFile || !coluna)
+        return updateStatus("Selecione o arquivo CSV e informe a coluna.");
+      sendRequest("/sendcsv", { coluna, csv: csvFile });
+    });
+
+    document.getElementById("btnStart").addEventListener("click", () => {
+      sendRequest("/start");
+    });
+
+    document.getElementById("btnStop").addEventListener("click", () => {
+      sendRequest("/stop");
+    });
+
+    // Novo botão: Comparar Leitura
+    document.getElementById("btnComparar").addEventListener("click", () => {
+      sendRequest("/comparar");
+    });
+
+    // Novo botão: Capturar Códigos (OpenCV)
+    document.getElementById("btnCapturar").addEventListener("click", () => {
+      sendRequest("/capturar");
+    });
+  </script>
 </body>
 </html>
