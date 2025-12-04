@@ -1,36 +1,51 @@
+import threading
+import webbrowser
+import time
+
+from webserver.app import app
 from rea_connect.connect_client import ConexaoREA
 from rea_connect.rea_commands import ComandosREA
+from rea_connect.rea_manager import REAManager
+from rea_connect.captura_qr import iniciar_camera
+
+
+def iniciar_web():
+    print("🌐 Iniciando servidor web...")
+    webbrowser.open("http://127.0.0.1:5000")
+    app.run(port=5000, debug=False, use_reloader=False)
+
 
 def main():
+    print("🚀 Iniciando sistema Aleusa Brasil...")
+
     HOST = "169.254.9.228"
     PORT = 22171
 
     conexao = ConexaoREA(HOST, PORT)
     conexao.conectar()
+    conexao.iniciar_recebimento()
 
     comandos = ComandosREA(conexao)
-    while True:
-        comando = input("Digite 'start' | 'stop' | 'sair' | 'info' | 'enviar_csv':  ").strip().lower()
+    manager = REAManager(conexao, comandos)
 
-        match comando:
-            case "start":
-                comandos.start()
+    print("✔ Conectado ao Controlador REA-PI.")
 
-            case "stop":
-                comandos.stop()
+    # Registrar manager dentro do Flask
+    app.manager = manager
 
-            case "info":
-                comandos.info()
+    thread_web = threading.Thread(target=iniciar_web, daemon=True)
+    thread_web.start()
 
-            case "enviar_csv":
-                comandos.enviar_csv()
+    thread_camera = threading.Thread(
+        target=iniciar_camera, args=(manager.receber_camera,), daemon=True
+    )
+    thread_camera.start()
 
-            case "sair":
-                comandos.sair()
-                break
-
-            case _:
-                print("Comando inválido, tente novamente.")
+    try:
+        while True:
+            time.sleep(10)
+    except KeyboardInterrupt:
+        comandos.stop()
 
 
 if __name__ == "__main__":

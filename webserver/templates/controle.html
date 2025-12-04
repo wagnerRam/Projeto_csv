@@ -1,0 +1,140 @@
+{% extends "base.html" %}
+{% block title %}Controle - Aleusa Brasil{% endblock %}
+{% set active_page = 'controle' %}
+
+{% block content %}
+<!-- 🔹 Conexão -->
+<div class="card p-4 shadow-sm mb-4">
+  <h5 class="mb-3">Conexão</h5>
+  <div class="row g-3 align-items-end">
+    <div class="col-md-6">
+      <label for="ip" class="form-label">IP do Equipamento</label>
+      <input type="text" class="form-control" id="ip" placeholder="Ex: 192.168.0.100">
+    </div>
+    <div class="col-md-6">
+      <label class="form-label d-block">&nbsp;</label>
+      <div class="d-flex gap-2">
+        <button id="btnConnect" class="btn w-100">Conectar</button>
+        <button id="btnReconnect" class="btn w-100">Reconectar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 🔹 Arquivo CSV -->
+<div class="card p-4 shadow-sm mb-4">
+  <h5 class="mb-3">Arquivo CSV</h5>
+  <div class="row g-3 align-items-end">
+    <div class="col-md-6">
+      <label for="csv" class="form-label">Selecionar CSV</label>
+      <input type="file" class="form-control" id="csv" accept=".csv">
+    </div>
+    <div class="col-md-6">
+      <label for="coluna" class="form-label">Nome da Coluna</label>
+      <input type="text" class="form-control" id="coluna" placeholder="Ex: codigo">
+    </div>
+  </div>
+  <div class="mt-3 text-center">
+    <button id="btnSendCSV" class="btn px-4">Enviar CSV</button>
+    <button id="btnEnviarXML" class="btn px-4">Enviar para Controlador</button>
+  </div>
+</div>
+
+<!-- 🔹 Controle do Job -->
+<div class="card p-4 shadow-sm mb-4">
+  <h5 class="mb-3">Controle</h5>
+  <div class="d-flex justify-content-center gap-3 flex-wrap">
+    <button id="btnStart" class="btn px-4">Start Job</button>
+    <button id="btnStop" class="btn px-4">Stop Job</button>
+    <button id="btnComparar" class="btn px-4">Comparar Leitura</button>
+    <button id="btnCapturar" class="btn px-4">Capturar Códigos</button>
+  </div>
+</div>
+
+<!-- 🔹 Status -->
+<div class="card p-4 shadow-sm">
+  <h5 class="mb-3">Status</h5>
+  <div id="statusBox" class="border rounded p-3 bg-white" style="min-height: 100px;">
+    Aguardando ação...
+  </div>
+</div>
+
+<!-- 🔹 Estilo original Aleusa -->
+<style>
+  body {
+    background-color: #f9f9f9;
+    color: #212529;
+    font-family: "Segoe UI", Arial, sans-serif;
+  }
+
+  .card {
+    border: none;
+    border-radius: 10px;
+  }
+
+  h5 {
+    color: #c8102e;
+    font-weight: 600;
+  }
+
+  button {
+    border-radius: 6px !important;
+    border: 1px solid #c8102e !important;
+    color: #c8102e !important;
+    background-color: #fff !important;
+    font-weight: 500;
+  }
+
+  button:hover {
+    background-color: #c8102e !important;
+    color: #fff !important;
+    transition: 0.2s;
+  }
+
+  #statusBox {
+    min-height: 100px;
+  }
+</style>
+
+<script>
+  const statusBox = document.getElementById("statusBox");
+
+  function updateStatus(text) {
+    statusBox.innerText = text;
+  }
+
+  async function sendRequest(url, data = {}) {
+    try {
+      const formData = new FormData();
+      for (const key in data) formData.append(key, data[key]);
+      const response = await fetch(url, { method: 'POST', body: formData });
+      const result = await response.json();
+      updateStatus(result.status);
+    } catch (error) {
+      updateStatus('Erro na comunicação com o servidor.');
+      console.error(error);
+    }
+  }
+
+  document.getElementById("btnConnect").addEventListener("click", () => {
+    const ip = document.getElementById("ip").value;
+    if (!ip) return updateStatus("Informe o IP do equipamento.");
+    sendRequest("/connect", { ip });
+  });
+
+  document.getElementById("btnReconnect").addEventListener("click", () => sendRequest("/reconnect"));
+  document.getElementById("btnSendCSV").addEventListener("click", () => {
+    const csvFile = document.getElementById("csv").files[0];
+    const coluna = document.getElementById("coluna").value;
+    if (!csvFile || !coluna)
+      return updateStatus("Selecione o arquivo CSV e informe a coluna.");
+    sendRequest("/sendcsv", { coluna, csv: csvFile });
+  });
+
+  document.getElementById("btnEnviarXML").addEventListener("click", () => sendRequest("/enviar_xml"));
+  document.getElementById("btnStart").addEventListener("click", () => sendRequest("/start"));
+  document.getElementById("btnStop").addEventListener("click", () => sendRequest("/stop"));
+  document.getElementById("btnComparar").addEventListener("click", () => sendRequest("/comparar"));
+  document.getElementById("btnCapturar").addEventListener("click", () => sendRequest("/capturar"));
+</script>
+{% endblock %}
