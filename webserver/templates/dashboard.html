@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+
+<h2 class="mb-4">📊 Dashboard</h2>
+
+<!-- CARDS -->
+<div class="row mb-4">
+
+    <!-- Card 1 -->
+    <div class="col-md-3 mb-3">
+        <div class="card shadow-sm border-0">
+            <div class="card-body">
+                <h5 class="card-title">Códigos Enviados</h5>
+                <h2 class="fw-bold text-primary">0</h2>
+                <p class="text-muted small">Total enviados ao impressor</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-md-3 mb-3">
+        <div class="card shadow-sm border-0">
+            <div class="card-body">
+                <h5 class="card-title">Códigos Impressos</h5>
+                <h2 class="fw-bold text-success">0</h2>
+                <p class="text-muted small">Confirmados pelo equipamento</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-md-3 mb-3">
+        <div class="card shadow-sm border-0">
+            <div class="card-body">
+                <h5 class="card-title">Códigos Lidos</h5>
+                <h2 class="fw-bold text-warning">0</h2>
+                <p class="text-muted small">Detectados pela câmera</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="col-md-3 mb-3">
+        <div class="card shadow-sm border-0">
+            <div class="card-body">
+                <h5 class="card-title">Status da Impressora</h5>
+                <h2 class="fw-bold text-secondary">Desconhecido</h2>
+                <p class="text-muted small">Aguardando comunicação</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- SEÇÃO DE GRÁFICOS (opcional, posso integrar depois) -->
+<div class="card shadow-sm border-0 mb-4">
+    <div class="card-body">
+        <h5 class="card-title mb-3">Gráfico de Produção</h5>
+        <div class="alert alert-info mb-0">
+            O gráfico será exibido aqui. Quer que eu adicione Chart.js?
+        </div>
+    </div>
+</div>
+
+<!-- LOGS RÁPIDOS -->
+<div class="card shadow-sm border-0">
+    <div class="card-body">
+        <h5 class="card-title">Logs Recentes</h5>
+        <pre style="background:#f8f9fa; padding:15px; border-radius:6px; max-height:200px; overflow-y:auto;">
+Nenhum log carregado ainda.
+        </pre>
+    </div>
+</div>
+
+{% endblock %}

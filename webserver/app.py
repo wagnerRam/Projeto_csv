@@ -1,4 +1,4 @@
-from flask import Flask, render_template, jsonify, request
+from flask import Flask, render_template, jsonify, request, redirect
 import os, threading
 
 app = Flask(__name__)
@@ -8,20 +8,52 @@ manager = None
 
 
 # ----------------------------
-# ROTAS PÁGINA PRINCIPAL
+# ROTA INICIAL → DASHBOARD
 # ----------------------------
 @app.route("/")
-def controle():
-    """Página principal"""
+def home():
+    """Redireciona para o dashboard ao abrir o webserver"""
+    return redirect("/dashboard")
+
+
+# ----------------------------
+# DASHBOARD
+# ----------------------------
+@app.route("/dashboard")
+def dashboard():
     try:
-        return render_template("controle.html", active_page="controle")
+        return render_template("dashboard.html", active_page="dashboard")
     except Exception as e:
-        print(f"❌ Erro ao renderizar controle.html: {e}")
+        print(f"❌ Erro ao renderizar dashboard.html: {e}")
         return f"<h3 style='color:red;'>Erro interno: {e}</h3>"
 
 
 # ----------------------------
-# ROTAS EXISTENTES
+# PÁGINA PROJETO CSV
+# ----------------------------
+@app.route("/projeto_csv")
+def projeto_csv():
+    try:
+        return render_template("projeto_csv.html", active_page="projeto_csv")
+    except Exception as e:
+        print(f"❌ Erro ao renderizar projeto_csv.html: {e}")
+        return f"<h3 style='color:red;'>Erro interno: {e}</h3>"
+
+
+# ----------------------------
+# CONFIGURAÇÕES DA CÂMERA
+# ----------------------------
+@app.route("/camera")
+def camera_config():
+    try:
+        return render_template("camera.html", active_page="camera")
+    except Exception as e:
+        print(f"❌ Erro ao renderizar camera.html: {e}")
+        return f"<h3 style='color:red;'>Erro interno: {e}</h3>"
+
+
+# ----------------------------
+# ENVIAR IP E CONECTAR
 # ----------------------------
 @app.route("/connect", methods=["POST"])
 def connect():
@@ -30,7 +62,10 @@ def connect():
     return jsonify({"status": f"Conectado ao controlador em {ip}"})
 
 
-@app.route("/shutdown", methods=["POST"])
+# ----------------------------
+# ENCERRAR WEBSERVER
+# ----------------------------
+@app.route("/shutdown", methods=["POST", "GET"])
 def shutdown():
     print("🛑 Encerrando servidor manualmente...")
     threading.Timer(1.0, lambda: os._exit(0)).start()
@@ -38,7 +73,7 @@ def shutdown():
 
 
 # ----------------------------
-# NOVO — ENVIAR CÓDIGO AO REA
+# API — ENVIAR CÓDIGO AO REA
 # ----------------------------
 @app.route("/api/enviar_codigo", methods=["POST"])
 def enviar_codigo():
@@ -54,7 +89,7 @@ def enviar_codigo():
 
 
 # ----------------------------
-# NOVO — STATUS DO PROCESSO
+# API — STATUS DO PROCESSO
 # ----------------------------
 @app.route("/api/status")
 def status_rea():
