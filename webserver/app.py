@@ -3,103 +3,118 @@ import os, threading
 
 app = Flask(__name__)
 
-# Manager será configurado pelo main.py
-manager = None
+# Objetos injetados pelo main.py
+app.conexao = None
+app.comandos = None
+app.manager = None
 
 
-# ----------------------------
-# ROTA INICIAL → DASHBOARD
-# ----------------------------
+# ------------------------------
 @app.route("/")
 def home():
-    """Redireciona para o dashboard ao abrir o webserver"""
     return redirect("/dashboard")
 
 
-# ----------------------------
-# DASHBOARD
-# ----------------------------
+# ------------------------------
 @app.route("/dashboard")
 def dashboard():
-    try:
-        return render_template("dashboard.html", active_page="dashboard")
-    except Exception as e:
-        print(f"❌ Erro ao renderizar dashboard.html: {e}")
-        return f"<h3 style='color:red;'>Erro interno: {e}</h3>"
+    return render_template("dashboard.html", active_page="dashboard")
 
 
-# ----------------------------
-# PÁGINA PROJETO CSV
-# ----------------------------
+# ------------------------------
 @app.route("/projeto_csv")
 def projeto_csv():
-    try:
-        return render_template("projeto_csv.html", active_page="projeto_csv")
-    except Exception as e:
-        print(f"❌ Erro ao renderizar projeto_csv.html: {e}")
-        return f"<h3 style='color:red;'>Erro interno: {e}</h3>"
+    return render_template("projeto_csv.html", active_page="projeto_csv")
 
 
-# ----------------------------
-# CONFIGURAÇÕES DA CÂMERA
-# ----------------------------
+# ------------------------------
 @app.route("/camera")
 def camera_config():
-    try:
-        return render_template("camera.html", active_page="camera")
-    except Exception as e:
-        print(f"❌ Erro ao renderizar camera.html: {e}")
-        return f"<h3 style='color:red;'>Erro interno: {e}</h3>"
+    return render_template("camera.html", active_page="camera")
 
 
-# ----------------------------
-# ENVIAR IP E CONECTAR
-# ----------------------------
+# ------------------------------
 @app.route("/connect", methods=["POST"])
 def connect():
-    ip = request.form.get("ip", "Desconhecido")
+    ip = request.form.get("ip", None)
     print(f"🔌 Conectando ao REA-PI em {ip}")
-    return jsonify({"status": f"Conectado ao controlador em {ip}"})
+
+    if not app.conexao:
+        return jsonify({"status": "Erro: objeto conexao não inicializado"}), 500
+
+    try:
+        app.conexao.desconectar()
+        app.conexao.host = ip
+        app.conexao.conectar()
+        app.conexao.iniciar_recebimento()
+        return jsonify({"status": f"Conectado ao REA-PI em {ip}"})
+    except Exception as e:
+        print("Erro ao conectar:", e)
+        return jsonify({"status": f"Erro ao conectar: {e}"}), 500
 
 
-# ----------------------------
-# ENCERRAR WEBSERVER
-# ----------------------------
+# ------------------------------
+@app.route("/start", methods=["POST"])
+def start_job():
+    if not app.comandos:
+        return jsonify({"erro": "ComandosREA não inicializado"}), 500
+    try:
+        app.comandos.start()
+        return jsonify({"status": "start_ok"})
+    except Exception as e:
+        return jsonify({"erro": str(e)}), 500
+
+
+# ------------------------------
+@app.route("/stop", methods=["POST"])
+def stop_job():
+    if not app.comandos:
+        return jsonify({"erro": "ComandosREA não inicializado"}), 500
+    try:
+        app.comandos.stop()
+        return jsonify({"status": "stop_ok"})
+    except Exception as e:
+        return jsonify({"erro": str(e)}), 500
+
+
+# ------------------------------
+@app.route("/sendcsv", methods=["POST"])
+def send_csv():
+    if not app.comandos:
+        return jsonify({"erro": "ComandosREA não inicializado"}), 500
+    try:
+        app.comandos.enviar_csv()
+        return jsonify({"status": "csv_ok"})
+    except Exception as e:
+        return jsonify({"erro": str(e)}), 500
+
+
+# ------------------------------
+@app.route("/info", methods=["POST"])
+def obter_info():
+    if not app.comandos:
+        return jsonify({"erro": "ComandosREA não inicializado"}), 500
+    try:
+        app.comandos.info()
+        return jsonify({"status": "info_ok"})
+    except Exception as e:
+        return jsonify({"erro": str(e)}), 500
+
+@app.route("/api/estado")
+def estado_realtime():
+    if not app.manager:
+        return jsonify({"status": "desconectado"})
+
+    return jsonify({
+        "status": "conectado" if app.manager.conexao.conectado else "desconectado",
+        "enviados": app.manager.enviados,
+        "impressos": app.manager.impressos,
+        "lido": app.manager.codigo_lido
+    })
+
+
+# ------------------------------
 @app.route("/shutdown", methods=["POST", "GET"])
 def shutdown():
-    print("🛑 Encerrando servidor manualmente...")
     threading.Timer(1.0, lambda: os._exit(0)).start()
     return jsonify({"status": "Servidor encerrado."})
-
-
-# ----------------------------
-# API — ENVIAR CÓDIGO AO REA
-# ----------------------------
-@app.route("/api/enviar_codigo", methods=["POST"])
-def enviar_codigo():
-    global manager
-    dados = request.json
-    codigo = dados.get("codigo")
-
-    if not codigo:
-        return jsonify({"erro": "Código não informado"}), 400
-
-    manager.enviar_conteudo(codigo)
-    return jsonify({"status": "OK", "codigo": codigo})
-
-
-# ----------------------------
-# API — STATUS DO PROCESSO
-# ----------------------------
-@app.route("/api/status")
-def status_rea():
-    global manager
-    return jsonify(manager.get_status())
-
-
-# ----------------------------
-# EXECUÇÃO
-# ----------------------------
-if __name__ == "__main__":
-    print("🌐 Iniciando Webserver - Aleusa Brasil...")
-    app.run(port=5000, debug=True, use_reloader=False)

@@ -13,7 +13,7 @@
         <div class="card shadow-sm border-0">
             <div class="card-body">
                 <h5 class="card-title">Códigos Enviados</h5>
-                <h2 class="fw-bold text-primary">0</h2>
+                <h2 id="card_enviados" class="fw-bold text-primary">0</h2>
                 <p class="text-muted small">Total enviados ao impressor</p>
             </div>
         </div>
@@ -24,7 +24,7 @@
         <div class="card shadow-sm border-0">
             <div class="card-body">
                 <h5 class="card-title">Códigos Impressos</h5>
-                <h2 class="fw-bold text-success">0</h2>
+                <h2 id="card_impressos" class="fw-bold text-success">0</h2>
                 <p class="text-muted small">Confirmados pelo equipamento</p>
             </div>
         </div>
@@ -35,7 +35,7 @@
         <div class="card shadow-sm border-0">
             <div class="card-body">
                 <h5 class="card-title">Códigos Lidos</h5>
-                <h2 class="fw-bold text-warning">0</h2>
+                <h2 id="card_lidos" class="fw-bold text-warning">0</h2>
                 <p class="text-muted small">Detectados pela câmera</p>
             </div>
         </div>
@@ -46,14 +46,14 @@
         <div class="card shadow-sm border-0">
             <div class="card-body">
                 <h5 class="card-title">Status da Impressora</h5>
-                <h2 class="fw-bold text-secondary">Desconhecido</h2>
-                <p class="text-muted small">Aguardando comunicação</p>
+                <h2 id="card_status" class="fw-bold text-secondary">Desconhecido</h2>
+                <p id="card_status_desc" class="text-muted small">Aguardando comunicação</p>
             </div>
         </div>
     </div>
 </div>
 
-<!-- SEÇÃO DE GRÁFICOS (opcional, posso integrar depois) -->
+<!-- SEÇÃO DE GRÁFICOS -->
 <div class="card shadow-sm border-0 mb-4">
     <div class="card-body">
         <h5 class="card-title mb-3">Gráfico de Produção</h5>
@@ -67,10 +67,67 @@
 <div class="card shadow-sm border-0">
     <div class="card-body">
         <h5 class="card-title">Logs Recentes</h5>
-        <pre style="background:#f8f9fa; padding:15px; border-radius:6px; max-height:200px; overflow-y:auto;">
+        <pre id="logs_area" 
+             style="background:#f8f9fa; padding:15px; border-radius:6px; max-height:200px; overflow-y:auto;">
 Nenhum log carregado ainda.
         </pre>
     </div>
 </div>
 
+{% endblock %}
+
+{% block scripts %}
+<script>
+function atualizarDashboard() {
+
+    fetch("/api/estado")
+        .then(r => r.json())
+        .then(d => {
+
+            // --- Status ---
+            let statusEl = document.getElementById("card_status");
+            let descEl   = document.getElementById("card_status_desc");
+
+            if (d.status === "conectado") {
+                statusEl.textContent = "Conectado";
+                statusEl.className = "fw-bold text-success";
+                descEl.textContent = "Impressor operacional";
+            } else {
+                statusEl.textContent = "Desconectado";
+                statusEl.className = "fw-bold text-danger";
+                descEl.textContent = "Tentando reconectar...";
+            }
+
+            // --- Quantidades ---
+            document.getElementById("card_enviados").textContent  = d.enviados.length;
+            document.getElementById("card_impressos").textContent = d.impressos.length;
+            document.getElementById("card_lidos").textContent     = d.lido ? 1 : 0;
+
+            // --- Logs ---
+            let logsText = "";
+
+            if (d.enviados.length) {
+                logsText += "📤 Enviados:\n" + d.enviados.join("\n") + "\n\n";
+            }
+
+            if (d.impressos.length) {
+                logsText += "🖨 Impressos:\n" + d.impressos.join("\n") + "\n\n";
+            }
+
+            if (d.lido) {
+                logsText += "🎥 Última leitura:\n" + d.lido + "\n\n";
+            }
+
+            document.getElementById("logs_area").textContent =
+                logsText || "Nenhum log carregado ainda.";
+        })
+        .catch(err => {
+            console.log("Erro:", err);
+        });
+}
+
+// Atualiza 3x por segundo
+setInterval(atualizarDashboard, 300);
+atualizarDashboard();
+</script>
 {% endblock %}
