@@ -5,7 +5,7 @@
         <Entry>
           <Reference>
             <Job>0</Job>
-            <Group>1</Group>
+            <Group>Front</Group>
             <Object>codigo_csv</Object>
             <Content>Texto_1</Content>
           </Reference>

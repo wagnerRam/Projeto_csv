@@ -38,10 +38,10 @@ def main():
     thread_web.start()
 
     # Iniciar câmera
-    thread_camera = threading.Thread(
-        target=iniciar_camera, args=(manager.receber_camera,), daemon=True
-    )
-    thread_camera.start()
+    # thread_camera = threading.Thread(
+    #     target=iniciar_camera, args=(manager.receber_camera,), daemon=True
+    # )
+    # thread_camera.start()
 
     # Loop principal
     try:

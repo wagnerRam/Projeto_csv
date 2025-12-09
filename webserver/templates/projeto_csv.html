@@ -98,43 +98,54 @@
 
 <script>
   const statusBox = document.getElementById("statusBox");
-
-  function updateStatus(text) {
-    statusBox.innerText = text;
-  }
+  const updateStatus = msg => statusBox.innerText = msg;
 
   async function sendRequest(url, data = {}) {
-    try {
-      const formData = new FormData();
-      for (const key in data) formData.append(key, data[key]);
-      const response = await fetch(url, { method: 'POST', body: formData });
-      const result = await response.json();
-      updateStatus(result.status);
-    } catch (error) {
-      updateStatus('Erro na comunicação com o servidor.');
-      console.error(error);
-    }
+    const fd = new FormData();
+    for (const k in data) fd.append(k, data[k]);
+
+    const res = await fetch(url, { method: "POST", body: fd });
+    const json = await res.json();
+    updateStatus(json.mensagem || json.status || "OK");
   }
 
-  document.getElementById("btnConnect").addEventListener("click", () => {
-    const ip = document.getElementById("ip").value;
-    if (!ip) return updateStatus("Informe o IP do equipamento.");
-    sendRequest("/connect", { ip });
-  });
-
-  document.getElementById("btnReconnect").addEventListener("click", () => sendRequest("/reconnect"));
+  // 1) ENVIAR CSV → salva + gera XML automático
   document.getElementById("btnSendCSV").addEventListener("click", () => {
     const csvFile = document.getElementById("csv").files[0];
-    const coluna = document.getElementById("coluna").value;
-    if (!csvFile || !coluna)
-      return updateStatus("Selecione o arquivo CSV e informe a coluna.");
-    sendRequest("/sendcsv", { coluna, csv: csvFile });
+    if (!csvFile) return updateStatus("Selecione um arquivo CSV.");
+
+    const fd = new FormData();
+    fd.append("arquivo", csvFile);
+
+    fetch("/upload_csv", {
+      method: "POST",
+      body: fd
+    })
+    .then(r => r.json())
+    .then(j => updateStatus(j.mensagem))
+    .catch(() => updateStatus("Erro ao enviar CSV."));
   });
 
-  document.getElementById("btnEnviarXML").addEventListener("click", () => sendRequest("/enviar_xml"));
-  document.getElementById("btnStart").addEventListener("click", () => sendRequest("/start"));
-  document.getElementById("btnStop").addEventListener("click", () => sendRequest("/stop"));
-  document.getElementById("btnComparar").addEventListener("click", () => sendRequest("/comparar"));
-  document.getElementById("btnCapturar").addEventListener("click", () => sendRequest("/capturar"));
+  // 2) ENVIAR PARA CONTROLADOR → só envia o XML já gerado
+  document.getElementById("btnEnviarXML").addEventListener("click", () => {
+    sendRequest("/send_to_rea");
+  });
+
+// Controle Geral
+document.getElementById("btnConnect").addEventListener("click", () => {
+  const ip = document.getElementById("ip").value;
+  sendRequest("/connect", { ip });
+});
+
+document.getElementById("btnReconnect").addEventListener("click", () => sendRequest("/reconnect"));
+
+document.getElementById("btnStart").addEventListener("click", () => sendRequest("/start"));
+document.getElementById("btnStop").addEventListener("click", () => sendRequest("/stop"));
+
+// ✔ CORRIGIDO — agora a câmera abre somente quando você clicar
+document.getElementById("btnCapturar").addEventListener("click", () => {
+  sendRequest("/capturar");
+});
+
 </script>
 {% endblock %}

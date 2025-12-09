@@ -44,7 +44,7 @@ def gerar_xml():
 
     elemento_referencia = etree.SubElement(elemento_entry, "Reference")
     etree.SubElement(elemento_referencia, "Job").text = "0"
-    etree.SubElement(elemento_referencia, "Group").text = "1"
+    etree.SubElement(elemento_referencia, "Group").text = "Front"
     etree.SubElement(elemento_referencia, "Object").text = "codigo_csv"
     etree.SubElement(elemento_referencia, "Content").text = "Texto_1"
 
