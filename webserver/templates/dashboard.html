@@ -12,9 +12,9 @@
     <div class="col-md-3 mb-3">
         <div class="card shadow-sm border-0">
             <div class="card-body">
-                <h5 class="card-title">Códigos Enviados</h5>
+                <h5 class="card-title">Códigos Enviados </h5>
                 <h2 id="card_enviados" class="fw-bold text-primary">0</h2>
-                <p class="text-muted small">Total enviados ao impressor</p>
+                <p class="text-muted small">Total de codigos enviados</p>
             </div>
         </div>
     </div>
@@ -25,7 +25,7 @@
             <div class="card-body">
                 <h5 class="card-title">Códigos Impressos</h5>
                 <h2 id="card_impressos" class="fw-bold text-success">0</h2>
-                <p class="text-muted small">Confirmados pelo equipamento</p>
+                <p class="text-muted small">Codigos impressos pelo controlador</p>
             </div>
         </div>
     </div>
@@ -67,8 +67,8 @@
 <div class="card shadow-sm border-0">
     <div class="card-body">
         <h5 class="card-title">Logs Recentes</h5>
-        <pre id="logs_area" 
-             style="background:#f8f9fa; padding:15px; border-radius:6px; max-height:200px; overflow-y:auto;">
+        <pre id="logs_area"
+            style="background:#f8f9fa; padding:15px; border-radius:6px; max-height:200px; overflow-y:auto;">
 Nenhum log carregado ainda.
         </pre>
     </div>
@@ -78,56 +78,62 @@ Nenhum log carregado ainda.
 
 {% block scripts %}
 <script>
-function atualizarDashboard() {
+    function atualizarDashboard() {
 
-    fetch("/api/estado")
-        .then(r => r.json())
-        .then(d => {
+        fetch("/api/estado")
+            .then(r => r.json())
+            .then(d => {
 
-            // --- Status ---
-            let statusEl = document.getElementById("card_status");
-            let descEl   = document.getElementById("card_status_desc");
+                // --- Status ---
+                let statusEl = document.getElementById("card_status");
+                let descEl = document.getElementById("card_status_desc");
 
-            if (d.status === "conectado") {
-                statusEl.textContent = "Conectado";
-                statusEl.className = "fw-bold text-success";
-                descEl.textContent = "Impressor operacional";
-            } else {
-                statusEl.textContent = "Desconectado";
-                statusEl.className = "fw-bold text-danger";
-                descEl.textContent = "Tentando reconectar...";
-            }
+                if (d.status === "conectado") {
+                    statusEl.textContent = "Conectado";
+                    statusEl.className = "fw-bold text-success";
+                    descEl.textContent = "Impressor operacional";
+                } else {
+                    statusEl.textContent = "Desconectado";
+                    statusEl.className = "fw-bold text-danger";
+                    descEl.textContent = "Tentando reconectar...";
+                }
 
-            // --- Quantidades ---
-            document.getElementById("card_enviados").textContent  = d.enviados.length;
-            document.getElementById("card_impressos").textContent = d.impressos.length;
-            document.getElementById("card_lidos").textContent     = d.lido ? 1 : 0;
+                // --- Quantidades ---
+                document.getElementById("card_enviados").textContent = d.enviados.length;
+                document.getElementById("card_impressos").textContent = d.impressos.length;
+                document.getElementById("card_lidos").textContent = d.lidos.length;
 
-            // --- Logs ---
-            let logsText = "";
 
-            if (d.enviados.length) {
-                logsText += "📤 Enviados:\n" + d.enviados.join("\n") + "\n\n";
-            }
+                // --- Logs ---
+                let logsText = "";
 
-            if (d.impressos.length) {
-                logsText += "🖨 Impressos:\n" + d.impressos.join("\n") + "\n\n";
-            }
+                if (d.enviados.length) {
+                    logsText += "📤 Enviados:\n" + d.enviados.join("\n") + "\n\n";
+                }
 
-            if (d.lido) {
-                logsText += "🎥 Última leitura:\n" + d.lido + "\n\n";
-            }
+                if (d.impressos.length) {
+                    logsText += "🖨 Impressos:\n" + d.impressos.join("\n") + "\n\n";
+                }
 
-            document.getElementById("logs_area").textContent =
-                logsText || "Nenhum log carregado ainda.";
-        })
-        .catch(err => {
-            console.log("Erro:", err);
-        });
-}
+                if (d.lidos.length) {
+                    logsText += "🎥 Lidos:\n" + d.lidos.join("\n") + "\n\n";
+                }
 
-// Atualiza 3x por segundo
-setInterval(atualizarDashboard, 300);
-atualizarDashboard();
+                if (d.lido) {
+                    logsText += "🔎 Última leitura:\n" + d.lido + "\n";
+                }
+
+                document.getElementById("logs_area").textContent =
+                    logsText || "Nenhum log carregado ainda.";
+
+            })
+            .catch(err => {
+                console.log("Erro:", err);
+            });
+    }
+
+    // Atualiza 3x por segundo
+    setInterval(atualizarDashboard, 300);
+    atualizarDashboard();
 </script>
 {% endblock %}

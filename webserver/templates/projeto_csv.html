@@ -14,8 +14,9 @@
     <div class="col-md-6">
       <label class="form-label d-block">&nbsp;</label>
       <div class="d-flex gap-2">
-        <button id="btnConnect" class="btn w-100">Conectar</button>
-        <button id="btnReconnect" class="btn w-100">Reconectar</button>
+        <!-- ❗ type corrigido -->
+        <button type="button" id="btnConnect" class="btn w-100">Conectar</button>
+        <button type="button" id="btnReconnect" class="btn w-100">Reconectar</button>
       </div>
     </div>
   </div>
@@ -35,8 +36,8 @@
     </div>
   </div>
   <div class="mt-3 text-center">
-    <button id="btnSendCSV" class="btn px-4">Enviar CSV</button>
-    <button id="btnEnviarXML" class="btn px-4">Enviar para Controlador</button>
+    <button type="button" id="btnSendCSV" class="btn px-4">Enviar CSV</button>
+    <button type="button" id="btnEnviarXML" class="btn px-4">Enviar para Controlador</button>
   </div>
 </div>
 
@@ -44,10 +45,10 @@
 <div class="card p-4 shadow-sm mb-4">
   <h5 class="mb-3">Controle</h5>
   <div class="d-flex justify-content-center gap-3 flex-wrap">
-    <button id="btnStart" class="btn px-4">Start Job</button>
-    <button id="btnStop" class="btn px-4">Stop Job</button>
-    <button id="btnComparar" class="btn px-4">Comparar Leitura</button>
-    <button id="btnCapturar" class="btn px-4">Capturar Códigos</button>
+    <button type="button" id="btnStart" class="btn px-4">Start Job</button>
+    <button type="button" id="btnStop" class="btn px-4">Stop Job</button>
+    <button type="button" id="btnComparar" class="btn px-4">Comparar Leitura</button>
+    <button type="button" id="btnCapturar" class="btn px-4">Capturar Códigos</button>
   </div>
 </div>
 
@@ -59,7 +60,7 @@
   </div>
 </div>
 
-<!-- 🔹 Estilo original Aleusa -->
+<!-- 🔹 Estilo original Aleusa (INALTERADO) -->
 <style>
   body {
     background-color: #f9f9f9;
@@ -98,6 +99,8 @@
 
 <script>
   const statusBox = document.getElementById("statusBox");
+  const ipInput = document.getElementById("ip");
+
   const updateStatus = msg => statusBox.innerText = msg;
 
   async function sendRequest(url, data = {}) {
@@ -109,7 +112,28 @@
     updateStatus(json.mensagem || json.status || "OK");
   }
 
-  // 1) ENVIAR CSV → salva + gera XML automático
+  // 🔄 SINCRONIZA ESTADO AO CARREGAR A PÁGINA
+  document.addEventListener("DOMContentLoaded", () => {
+    fetch("/api/estado")
+      .then(r => r.json())
+      .then(d => {
+
+        // IP
+        if (d.ip) {
+          ipInput.value = d.ip;
+        }
+
+        // Status
+        if (d.status === "conectado") {
+          updateStatus("✅ Conectado ao controlador");
+        } else {
+          updateStatus("⚠️ Desconectado — aguardando ação");
+        }
+      })
+      .catch(() => updateStatus("Erro ao consultar estado."));
+  });
+
+  // CSV
   document.getElementById("btnSendCSV").addEventListener("click", () => {
     const csvFile = document.getElementById("csv").files[0];
     if (!csvFile) return updateStatus("Selecione um arquivo CSV.");
@@ -117,35 +141,37 @@
     const fd = new FormData();
     fd.append("arquivo", csvFile);
 
-    fetch("/upload_csv", {
-      method: "POST",
-      body: fd
-    })
-    .then(r => r.json())
-    .then(j => updateStatus(j.mensagem))
-    .catch(() => updateStatus("Erro ao enviar CSV."));
+    fetch("/upload_csv", { method: "POST", body: fd })
+      .then(r => r.json())
+      .then(j => updateStatus(j.mensagem))
+      .catch(() => updateStatus("Erro ao enviar CSV."));
   });
 
-  // 2) ENVIAR PARA CONTROLADOR → só envia o XML já gerado
   document.getElementById("btnEnviarXML").addEventListener("click", () => {
     sendRequest("/send_to_rea");
   });
 
-// Controle Geral
-document.getElementById("btnConnect").addEventListener("click", () => {
-  const ip = document.getElementById("ip").value;
-  sendRequest("/connect", { ip });
-});
+  // Conexão
+  document.getElementById("btnConnect").addEventListener("click", () => {
+    const ip = ipInput.value;
+    if (!ip) return updateStatus("Informe o IP do equipamento.");
+    sendRequest("/connect", { ip });
+  });
 
-document.getElementById("btnReconnect").addEventListener("click", () => sendRequest("/reconnect"));
+  document.getElementById("btnReconnect").addEventListener("click", () => {
+    sendRequest("/reconnect");
+  });
 
-document.getElementById("btnStart").addEventListener("click", () => sendRequest("/start"));
-document.getElementById("btnStop").addEventListener("click", () => sendRequest("/stop"));
+  document.getElementById("btnStart").addEventListener("click", () => {
+    sendRequest("/start");
+  });
 
-// ✔ CORRIGIDO — agora a câmera abre somente quando você clicar
-document.getElementById("btnCapturar").addEventListener("click", () => {
-  sendRequest("/capturar");
-});
+  document.getElementById("btnStop").addEventListener("click", () => {
+    sendRequest("/stop");
+  });
 
+  document.getElementById("btnCapturar").addEventListener("click", () => {
+    sendRequest("/capturar");
+  });
 </script>
 {% endblock %}

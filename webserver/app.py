@@ -110,6 +110,7 @@ def connect():
 
         app.conexao.iniciar_recebimento()
 
+        app.ip_conectado = ip 
         return jsonify({"status": "ok", "mensagem": "Controlador conectado!"})
 
     except Exception as e:
@@ -159,10 +160,14 @@ def obter_info():
 def estado_realtime():
     return jsonify({
         "status": "conectado" if app.manager.conexao.conectado else "desconectado",
+        "ip": getattr(app, "ip_conectado", ""),
         "enviados": app.manager.enviados,
         "impressos": app.manager.impressos,
+        "lidos": app.manager.lidos,         
         "lido": app.manager.codigo_lido
     })
+
+
 
 
 @app.route("/shutdown", methods=["POST", "GET"])
