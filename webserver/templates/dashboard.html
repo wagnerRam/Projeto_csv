@@ -98,25 +98,29 @@ Nenhum log carregado ainda.
                     descEl.textContent = "Tentando reconectar...";
                 }
 
-                // --- Quantidades ---
-                document.getElementById("card_enviados").textContent = d.enviados.length;
-                document.getElementById("card_impressos").textContent = d.impressos.length;
-                document.getElementById("card_lidos").textContent = d.lidos.length;
+                // --- Garantias de sequência ---
+                const enviados   = d.enviados   || [];
+                const impressos  = d.impressos  || [];
+                const lidos      = d.lidos      || [];
 
+                // --- Quantidades ---
+                document.getElementById("card_enviados").textContent  = enviados.length;
+                document.getElementById("card_impressos").textContent = impressos.length;
+                document.getElementById("card_lidos").textContent     = lidos.length;
 
                 // --- Logs ---
                 let logsText = "";
 
-                if (d.enviados.length) {
-                    logsText += "📤 Enviados:\n" + d.enviados.join("\n") + "\n\n";
+                if (enviados.length) {
+                    logsText += "📤 Enviados:\n" + enviados.join("\n") + "\n\n";
                 }
 
-                if (d.impressos.length) {
-                    logsText += "🖨 Impressos:\n" + d.impressos.join("\n") + "\n\n";
+                if (impressos.length) {
+                    logsText += "🖨 Impressos:\n" + impressos.join("\n") + "\n\n";
                 }
 
-                if (d.lidos.length) {
-                    logsText += "🎥 Lidos:\n" + d.lidos.join("\n") + "\n\n";
+                if (lidos.length) {
+                    logsText += "🎥 Lidos:\n" + lidos.join("\n") + "\n\n";
                 }
 
                 if (d.lido) {
@@ -136,4 +140,5 @@ Nenhum log carregado ainda.
     setInterval(atualizarDashboard, 300);
     atualizarDashboard();
 </script>
+
 {% endblock %}

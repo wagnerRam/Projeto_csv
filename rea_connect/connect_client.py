@@ -86,19 +86,28 @@ class ConexaoREA:
 
                 if b"</REA-JET>" in buffer:
                     partes = buffer.split(b"</REA-JET>")
+
                     for bloco in partes[:-1]:
-                        xml = bloco + b"</REA-JET>"
-                        self._armazenar(xml.decode("utf-8"))
+                        bloco += b"</REA-JET>"
+
+                        texto = bloco.decode("utf-8", errors="ignore")
+
+                        # 🔧 remove Content-Length e qualquer lixo antes do XML
+                        inicio = texto.find("<")
+                        if inicio == -1:
+                            continue
+
+                        xml_limpo = texto[inicio:]
+
+                        # ✅ grava XML limpo no buffer compartilhado
+                        with self._lock:
+                            self.buffer.append(xml_limpo)
+
                     buffer = partes[-1]
 
             except Exception as e:
                 print("Erro recebendo dados:", e)
                 break
-
-    # --------------------------------------------------------------
-    def _armazenar(self, xml):
-        with self._lock:
-            self.buffer.append(xml)
 
     # --------------------------------------------------------------
     def obter_mensagem(self):

@@ -14971,3 +14971,3138 @@ Content-Length: 367
 
 <?xml version="1.0"?>
 <REA-JET><REA-PI><Command name="IMAGESTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765889547646802603</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:53 ---
+Content-Length: 206
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="SETLABELCONTENT" id="100"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:53 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:53 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:53 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:53 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:53 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:53 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:53 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:53 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:53 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:53 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:53 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:53 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:53 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:53 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:53 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:53 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:53 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:53 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:53 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:53 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:53 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:53 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:53 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:54 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:55 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:56 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:56 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:56 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:56 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:56 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:56 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:56 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:56 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:56 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:56 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:56 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:56 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:56 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:56 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:56 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:58 ---
+
+Content-Length: 206
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="SETJOB" id="10"><Data/></Command><Status><Domain>102</Domain><Code>10</Code><Message>cannot replace a running job</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:58 ---
+
+Content-Length: 240
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="SUBSCRIBE" id="501"><Data><EVENT>PRINTSTART</EVENT></Data></Command><Status><Domain>400</Domain><Code>0</Code><Message>subscribtion successful done</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:58 ---
+
+Content-Length: 240
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="SUBSCRIBE" id="502"><Data><EVENT>IMAGESTART</EVENT></Data></Command><Status><Domain>400</Domain><Code>0</Code><Message>subscribtion successful done</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:07:58 ---
+
+Content-Length: 225
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="STARTJOB" id="1"><Data/></Command><Status><Domain>102</Domain><Code>10</Code><Message>you cannot do some actions while running a job</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:08:09 ---
+
+Content-Length: 367
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="PRINTSTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765890333754822644</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:08:09 ---
+
+Content-Length: 367
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="IMAGESTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765890333754835763</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:08:12 ---
+
+Content-Length: 367
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="PRINTSTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765890336700775838</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:08:12 ---
+
+Content-Length: 367
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="IMAGESTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765890336700789106</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:08:15 ---
+
+Content-Length: 367
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="PRINTSTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765890339647639103</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:08:15 ---
+
+Content-Length: 367
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="IMAGESTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765890339647652107</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:08:18 ---
+
+Content-Length: 367
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="PRINTSTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765890342574422587</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:08:18 ---
+
+Content-Length: 367
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="IMAGESTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765890342574435237</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:08:21 ---
+
+Content-Length: 367
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="PRINTSTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765890345505398015</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:08:21 ---
+
+Content-Length: 367
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="IMAGESTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765890345505411456</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:48 ---
+Content-Length: 206
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="SETLABELCONTENT" id="100"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:48 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:48 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:48 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:48 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:48 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:48 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:48 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:48 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:48 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:48 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:48 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:48 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:48 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:48 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:48 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:48 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:48 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:48 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:48 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:48 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:48 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:48 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:48 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:48 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:48 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:48 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:48 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:48 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:48 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:49 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:50 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:50 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:50 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:50 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:50 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:50 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:50 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:50 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:50 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:50 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:50 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:50 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:50 ---
+
+Content-Length: 205
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:50 ---
+
+Content-Length: 209
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="SETJOB" id="10"><Data/></Command><Status><Domain>102</Domain><Code>14</Code><Message>no name for job file specified!</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:50 ---
+
+Content-Length: 240
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="SUBSCRIBE" id="501"><Data><EVENT>PRINTSTART</EVENT></Data></Command><Status><Domain>400</Domain><Code>0</Code><Message>subscribtion successful done</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:50 ---
+
+Content-Length: 240
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="SUBSCRIBE" id="502"><Data><EVENT>IMAGESTART</EVENT></Data></Command><Status><Domain>400</Domain><Code>0</Code><Message>subscribtion successful done</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:24:50 ---
+
+Content-Length: 229
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="STARTJOB" id="1"><Data/></Command><Status><Domain>102</Domain><Code>18</Code><Message>internal info cartridge of head '0' not available!</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:25:02 ---
+
+Content-Length: 209
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="SETJOB" id="10"><Data/></Command><Status><Domain>102</Domain><Code>14</Code><Message>no name for job file specified!</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:25:02 ---
+
+Content-Length: 240
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="SUBSCRIBE" id="501"><Data><EVENT>PRINTSTART</EVENT></Data></Command><Status><Domain>400</Domain><Code>0</Code><Message>subscribtion successful done</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:25:02 ---
+
+Content-Length: 240
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="SUBSCRIBE" id="502"><Data><EVENT>IMAGESTART</EVENT></Data></Command><Status><Domain>400</Domain><Code>0</Code><Message>subscribtion successful done</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:25:02 ---
+
+Content-Length: 241
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="STARTJOB" id="1"><Data/></Command><Status><Domain>102</Domain><Code>90</Code><Message>required cartridge chip at least for head&lt;0&gt; not present</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:25:03 ---
+
+Content-Length: 885
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="GETCARTRIDGES" id=""><Data><CARTRIDGE><PRINTHEAD_ID>0</PRINTHEAD_ID><NAME>REA Multiple Black DC V3  </NAME><InkID>054980216</InkID><Serialnumber>00000000000009255350010031874300</Serialnumber><FillDate>20240917</FillDate><BestBefore>20250300</BestBefore><MaxPrintFrequency unit="Hz">15000</MaxPrintFrequency><MaxLevel unit="ml">35.000</MaxLevel><GAUGE_ML unit="ml">34.900</GAUGE_ML><GAUGE_PERCENT>99.714</GAUGE_PERCENT><LABELSPRINTABLE>93638</LABELSPRINTABLE><InkUsagePerPrint unit="nl">372.708</InkUsagePerPrint><INKUSAGEPERPRINT unit="nl">372</INKUSAGEPERPRINT><BULK>False</BULK><TEMP>-1</TEMP><DEFECTNOZZELS>-1</DEFECTNOZZELS><VoltageMode>ChipVoltage</VoltageMode><State/><Warning/><Error/></CARTRIDGE></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:25:03 ---
+
+Content-Length: 885
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="GETCARTRIDGES" id=""><Data><CARTRIDGE><PRINTHEAD_ID>0</PRINTHEAD_ID><NAME>REA Multiple Black DC V3  </NAME><InkID>054980216</InkID><Serialnumber>00000000000009255350010031874300</Serialnumber><FillDate>20240917</FillDate><BestBefore>20250300</BestBefore><MaxPrintFrequency unit="Hz">15000</MaxPrintFrequency><MaxLevel unit="ml">35.000</MaxLevel><GAUGE_ML unit="ml">34.900</GAUGE_ML><GAUGE_PERCENT>99.714</GAUGE_PERCENT><LABELSPRINTABLE>93638</LABELSPRINTABLE><InkUsagePerPrint unit="nl">372.708</InkUsagePerPrint><INKUSAGEPERPRINT unit="nl">372</INKUSAGEPERPRINT><BULK>False</BULK><TEMP>-1</TEMP><DEFECTNOZZELS>-1</DEFECTNOZZELS><VoltageMode>ChipVoltage</VoltageMode><State/><Warning/><Error/></CARTRIDGE></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:25:04 ---
+
+Content-Length: 885
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="GETCARTRIDGES" id=""><Data><CARTRIDGE><PRINTHEAD_ID>0</PRINTHEAD_ID><NAME>REA Multiple Black DC V3  </NAME><InkID>054980216</InkID><Serialnumber>00000000000009255350010031874300</Serialnumber><FillDate>20240917</FillDate><BestBefore>20250300</BestBefore><MaxPrintFrequency unit="Hz">15000</MaxPrintFrequency><MaxLevel unit="ml">35.000</MaxLevel><GAUGE_ML unit="ml">34.900</GAUGE_ML><GAUGE_PERCENT>99.714</GAUGE_PERCENT><LABELSPRINTABLE>73443</LABELSPRINTABLE><InkUsagePerPrint unit="nl">475.194</InkUsagePerPrint><INKUSAGEPERPRINT unit="nl">475</INKUSAGEPERPRINT><BULK>False</BULK><TEMP>-1</TEMP><DEFECTNOZZELS>-1</DEFECTNOZZELS><VoltageMode>ChipVoltage</VoltageMode><State/><Warning/><Error/></CARTRIDGE></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:25:19 ---
+
+Content-Length: 367
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="PRINTSTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765891363100052881</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:25:19 ---
+
+Content-Length: 367
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="IMAGESTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765891363100067714</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:25:22 ---
+
+Content-Length: 367
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="PRINTSTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765891366070521488</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:25:22 ---
+
+Content-Length: 367
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="IMAGESTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765891366070534722</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:25:25 ---
+
+Content-Length: 367
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="PRINTSTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765891369043226159</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:25:25 ---
+
+Content-Length: 367
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="IMAGESTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765891369043239367</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:25:27 ---
+
+Content-Length: 367
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="PRINTSTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765891371983578248</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:25:27 ---
+
+Content-Length: 367
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="IMAGESTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765891371983599446</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:25:30 ---
+
+Content-Length: 367
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="PRINTSTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765891374898397731</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:25:30 ---
+
+Content-Length: 367
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="IMAGESTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765891374898410903</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="SETLABELCONTENT" id="100"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:38 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:39 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:40 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:40 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:40 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:40 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:40 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:40 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:40 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:40 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:40 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:40 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:40 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:40 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:40 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:40 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:40 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:40 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:40 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="SETJOB" id="10"><Data/></Command><Status><Domain>102</Domain><Code>14</Code><Message>no name for job file specified!</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:40 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="SUBSCRIBE" id="501"><Data><EVENT>PRINTSTART</EVENT></Data></Command><Status><Domain>400</Domain><Code>0</Code><Message>subscribtion successful done</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:40 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="SUBSCRIBE" id="502"><Data><EVENT>IMAGESTART</EVENT></Data></Command><Status><Domain>400</Domain><Code>0</Code><Message>subscribtion successful done</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:40 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="STARTJOB" id="1"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>job successfully started</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:40 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="GETCARTRIDGES" id=""><Data><CARTRIDGE><PRINTHEAD_ID>0</PRINTHEAD_ID><NAME>REA Multiple Black DC V3  </NAME><InkID>054980216</InkID><Serialnumber>00000000000009255350010031874300</Serialnumber><FillDate>20240917</FillDate><BestBefore>20250300</BestBefore><MaxPrintFrequency unit="Hz">15000</MaxPrintFrequency><MaxLevel unit="ml">35.000</MaxLevel><GAUGE_ML unit="ml">34.900</GAUGE_ML><GAUGE_PERCENT>99.714</GAUGE_PERCENT><LABELSPRINTABLE>73421</LABELSPRINTABLE><InkUsagePerPrint unit="nl">475.194</InkUsagePerPrint><INKUSAGEPERPRINT unit="nl">475</INKUSAGEPERPRINT><BULK>False</BULK><TEMP>-1</TEMP><DEFECTNOZZELS>-1</DEFECTNOZZELS><VoltageMode>ChipVoltage</VoltageMode><State/><Warning/><Error/></CARTRIDGE></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:52 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="PRINTSTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765893076348803294</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:52 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="IMAGESTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765893076348817073</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:52 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="PRINTSTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765893076801228502</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:52 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="IMAGESTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765893076801240755</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:53 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="PRINTSTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765893077254753629</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:53 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="IMAGESTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765893077254766327</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:53 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="PRINTSTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765893077707060549</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:53 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="IMAGESTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765893077707073389</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:54 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="PRINTSTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765893078156995506</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:53:54 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="IMAGESTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765893078157008293</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="SETLABELCONTENT" id="100"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:15 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:16 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id="10"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:17 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="SETJOB" id="10"><Data/></Command><Status><Domain>102</Domain><Code>14</Code><Message>no name for job file specified!</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:17 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="SUBSCRIBE" id="501"><Data><EVENT>PRINTSTART</EVENT></Data></Command><Status><Domain>400</Domain><Code>0</Code><Message>subscribtion successful done</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:17 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="SUBSCRIBE" id="502"><Data><EVENT>IMAGESTART</EVENT></Data></Command><Status><Domain>400</Domain><Code>0</Code><Message>subscribtion successful done</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:17 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="STARTJOB" id="1"><Data/></Command><Status><Domain>102</Domain><Code>0</Code><Message>job successfully started</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:17 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="GETCARTRIDGES" id=""><Data><CARTRIDGE><PRINTHEAD_ID>0</PRINTHEAD_ID><NAME>REA Multiple Black DC V3  </NAME><InkID>054980216</InkID><Serialnumber>00000000000009255350010031874300</Serialnumber><FillDate>20240917</FillDate><BestBefore>20250300</BestBefore><MaxPrintFrequency unit="Hz">15000</MaxPrintFrequency><MaxLevel unit="ml">35.000</MaxLevel><GAUGE_ML unit="ml">34.900</GAUGE_ML><GAUGE_PERCENT>99.714</GAUGE_PERCENT><LABELSPRINTABLE>73416</LABELSPRINTABLE><InkUsagePerPrint unit="nl">475.194</InkUsagePerPrint><INKUSAGEPERPRINT unit="nl">475</INKUSAGEPERPRINT><BULK>False</BULK><TEMP>-1</TEMP><DEFECTNOZZELS>-1</DEFECTNOZZELS><VoltageMode>ChipVoltage</VoltageMode><State/><Warning/><Error/></CARTRIDGE></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:26 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="PRINTSTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765893170212105408</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:26 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="IMAGESTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765893170212119719</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:26 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="PRINTSTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765893170663232696</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:26 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="IMAGESTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765893170663245391</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:27 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="PRINTSTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765893171112620931</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:27 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="IMAGESTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765893171112633502</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:27 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="PRINTSTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765893171564976312</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:27 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="IMAGESTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765893171564988644</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:28 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="PRINTSTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765893172019874437</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
+
+--- 2025-12-16 14:55:28 ---
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="IMAGESTART" id=""><Data><Job>0</Job><Group>Front</Group><PrintTrigger>0</PrintTrigger><IsTriggerGroup>true</IsTriggerGroup><TS>1765893172019887626</TS><Duration unit="ms">0.000</Duration></Data></Command><Status><Domain>102</Domain><Code>0</Code><Message>successful executed</Message></Status></REA-PI></REA-JET>
