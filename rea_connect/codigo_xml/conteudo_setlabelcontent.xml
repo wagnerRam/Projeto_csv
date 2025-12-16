@@ -1,0 +1,16 @@
+<REA-JET>
+  <REA-PI version="3.9">
+    <Command name="SETLABELCONTENT" id="100">
+      <Data>
+        <Entry>
+          <Reference>
+            <Job>0</Job>
+            <Group>Front</Group>
+            <Object>codigo_csv</Object>
+            <Content>Texto_1</Content>
+          </Reference>
+        </Entry>
+      </Data>
+    </Command>
+  </REA-PI>
+</REA-JET>

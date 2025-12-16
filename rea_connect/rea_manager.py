@@ -12,10 +12,10 @@ class REAManager:
         self.comandos = comandos
 
         # =====================================================
-        # CONTROLE DE ENVIO (ESSENCIAL PARA NÃO ENTRAR EM LOOP)
+        # CONTROLE DE ENVIO
         # =====================================================
-        self.codigos_enviados_ao_rea = False   # usado no app.py
-        self.label_enviado = False             # compatibilidade / status
+        self.codigos_enviados_ao_rea = False
+        self.label_enviado = False
 
         # =====================================================
         # FILAS
@@ -83,7 +83,6 @@ class REAManager:
     # =====================================================
     # PROCESSAMENTO DE EVENTOS
     # =====================================================
-    
     def _processar(self, xml):
         self._log_xml(xml)
 
@@ -101,24 +100,18 @@ class REAManager:
         nome = cmd.attrib.get("name", "").upper()
 
         # ==============================
-        # EVENTOS DE IMPRESSÃO (PRIORIDADE)
+        # EVENTO QUE CONTA IMPRESSÃO
         # ==============================
         if nome == "IMAGESTART":
             self._evento_imagestart()
             return
 
-        if nome == "PRINTSTART":
-            self._evento_printstart(cmd, root)
-            return
-
-        if nome == "PRINTEND":
-            print("[REA] PRINTEND recebido")
-            return
-
         # ==============================
-        # IGNORAR APENAS ACKs
+        # IGNORAR EVENTOS DE CONTROLE
         # ==============================
         if nome in (
+            "PRINTSTART",
+            "PRINTEND",
             "SETLABELCONTENT",
             "ADDLABELCONTENT",
             "STARTJOB",
@@ -129,72 +122,9 @@ class REAManager:
         ):
             return
 
-    # def _processar(self, xml):
-    #     self._log_xml(xml)
-
-    #     try:
-    #         root = ET.fromstring(xml)
-    #     except Exception:
-    #         print("XML inválido recebido, ignorado:")
-    #         print(xml[:400].replace("\n", " "))
-    #         return
-
-    #     cmd = root.find(".//Command")
-    #     if cmd is None:
-    #         return
-
-    #     nome = cmd.attrib.get("name", "").upper()
-
-    #     # -------------------------------------------------
-    #     # IGNORAR ACK / STATUS
-    #     # -------------------------------------------------
-    #     if nome in (
-    #         "SETLABELCONTENT",
-    #         "ADDLABELCONTENT",
-    #         "STARTJOB",
-    #         "STOPJOB",
-    #         "SETJOB"
-    #     ):
-    #         return
-
-    #     # -------------------------------------------------
-    #     # EVENTOS REAIS
-    #     # -------------------------------------------------
-    #     if nome == "IMAGESTART":
-    #         self._evento_imagestart()
-    #         return
-
-    #     if nome == "PRINTSTART":
-    #         self._evento_printstart(cmd, root)
-    #         return
-
-    #     if nome == "PRINTEND":
-    #         print("[REA] PRINTEND recebido")
-    #         return
-
-    #     if nome == "WARNING":
-    #         print("[REA] ⚠ WARNING")
-    #         return
-
-    #     if nome == "ERROR":
-    #         print("[REA] ❌ ERRO")
-    #         return
-
     # =====================================================
-    # EVENTOS
+    # EVENTO IMAGESTART (ÚNICO CONTADOR)
     # =====================================================
-    def _evento_printstart(self, cmd, root):
-        codigo = self._try_extract_code(cmd, root)
-        if codigo:
-            with self._lock:
-                self.impressos.append(codigo)
-            print(f"[REA] PRINTSTART → {codigo}")
-        else:
-            self._evento_imagestart()
-
-        self._salvar_relatorio()
-        self._callback()
-
     def _evento_imagestart(self):
         with self._lock:
             self.indice += 1
@@ -212,19 +142,8 @@ class REAManager:
         self._callback()
 
     # =====================================================
-    # AUXILIARES
+    # CAMERA
     # =====================================================
-    def _try_extract_code(self, cmd, root):
-        v = cmd.findtext(".//Data/Entry/Value")
-        if v:
-            return v.strip()
-
-        for n in root.findall(".//Value"):
-            if n.text:
-                return n.text.strip()
-
-        return None
-
     def receber_camera(self, codigo):
         with self._lock:
             self.codigo_lido = codigo
@@ -235,6 +154,9 @@ class REAManager:
         self._salvar_relatorio()
         self._callback()
 
+    # =====================================================
+    # COMPARAÇÃO
+    # =====================================================
     def _comparar(self):
         with self._lock:
             if not self.impressos or not self.codigo_lido:
@@ -245,6 +167,9 @@ class REAManager:
             else:
                 print("❌ ERRO – leitura diferente")
 
+    # =====================================================
+    # CALLBACK PARA DASHBOARD
+    # =====================================================
     def _callback(self):
         if self.on_update:
             with self._lock:
