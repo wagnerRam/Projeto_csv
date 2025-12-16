@@ -25,7 +25,7 @@ class ConexaoREA:
             self.conectado = True
             print("✔ Conexão estabelecida com REA-PI")
 
-            # inicial
+            # Handshake inicial
             msg_inicial = self.socket.recv(1024).decode("utf-8")
             print(f"→ Inicial: {msg_inicial}")
 
@@ -34,7 +34,8 @@ class ConexaoREA:
             boas_vindas = self.socket.recv(4096).decode("utf-8")
             print(f"→ Welcome: {boas_vindas}")
 
-            versao = """
+            # VersionSelect
+            versao = """<?xml version="1.0" encoding="UTF-8"?>
 <REA-JET>
   <REA-PI>
     <VersionSelect>
@@ -68,12 +69,6 @@ class ConexaoREA:
         print("🔌 Socket desconectado.")
 
     # --------------------------------------------------------------
-    def reconectar(self):
-        self.desconectar()
-        time.sleep(0.2)
-        self.conectar()
-
-    # --------------------------------------------------------------
     def iniciar_recebimento(self):
         t = threading.Thread(target=self._loop_receber, daemon=True)
         t.start()
@@ -91,11 +86,9 @@ class ConexaoREA:
 
                 if b"</REA-JET>" in buffer:
                     partes = buffer.split(b"</REA-JET>")
-
                     for bloco in partes[:-1]:
                         xml = bloco + b"</REA-JET>"
                         self._armazenar(xml.decode("utf-8"))
-
                     buffer = partes[-1]
 
             except Exception as e:
@@ -113,12 +106,3 @@ class ConexaoREA:
             if self.buffer:
                 return self.buffer.pop(0)
             return None
-
-    # --------------------------------------------------------------
-    def enviar(self, xml):
-        try:
-            self.socket.sendall(montar_mensagem(xml))
-            return True
-        except Exception as e:
-            print("Erro ao enviar:", e)
-            return False

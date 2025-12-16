@@ -1,12 +1,12 @@
-
 from rea_connect.messages import montar_mensagem
-import pandas as pd
-import os
+
 
 class ComandosREA:
     def __init__(self, conexao, manager=None):
         self.conexao = conexao
         self.manager = manager
+
+    # ---------------------------------------------------------
     def enviar_xml(self, xml):
         try:
             self.conexao.socket.sendall(montar_mensagem(xml))
@@ -17,22 +17,29 @@ class ComandosREA:
             return False
 
     # ---------------------------------------------------------
-    # ENVIA TODOS OS CÓDIGOS VIA ADDLABELCONTENT
+    # SUBSCRIBE DE EVENTOS (REA-PI 3.9)
     # ---------------------------------------------------------
-    def enviar_codigos(self):
-        caminho = os.path.join("rea_connect", "codigos", "codigos_gerados.csv")
-
-        if not os.path.exists(caminho):
-            print("❌ codigos_gerados.csv não encontrado")
-            return
-
-        df = pd.read_csv(caminho, sep=";")
-
-        for codigo in df["CODIGO"]:
-            xml = f"""<?xml version="1.0" encoding="UTF-8"?>
+    def subscribe_event(self, event_name, job_id=0, cmd_id=500):
+        xml = f"""<?xml version="1.0" encoding="UTF-8"?>
 <REA-JET>
   <REA-PI version="3.9">
-    <Command name="ADDLABELCONTENT" id="200">
+    <Command name="SUBSCRIBE" id="{cmd_id}">
+      <Data>
+        <EVENT>{event_name}</EVENT>
+        <EVENT_ARGS name="JobID" value="{job_id}"/>
+      </Data>
+    </Command>
+  </REA-PI>
+</REA-JET>
+"""
+        self.enviar_xml(xml)
+
+    # ---------------------------------------------------------
+    def enviar_addlabelcontent(self, codigo):
+        xml = f"""<?xml version="1.0" encoding="UTF-8"?>
+<REA-JET>
+  <REA-PI version="3.9">
+    <Command name="ADDLABELCONTENT" id="10">
       <Data>
         <Entry>
           <Reference>
@@ -48,38 +55,13 @@ class ComandosREA:
   </REA-PI>
 </REA-JET>
 """
-            ok = self.enviar_xml(xml)
-            if ok and self.manager:
-                self.manager.enviados.append(codigo)
-
-        print("✔ Todos os códigos enviados ao buffer do REA")
-
-    # ---------------------------------------------------------
-    
-    def enviar_addlabelcontent(self, codigo):
-        xml = f"""<?xml version="1.0" encoding="UTF-8"?>
-    <REA-JET>
-      <REA-PI version="3.9">
-        <Command name="ADDLABELCONTENT" id="10">
-          <Data>
-            <Entry>
-              <Reference>
-                <Job>0</Job>
-                <Group>Front</Group>
-                <Object>codigo_csv</Object>
-                <Content>Texto_1</Content>
-              </Reference>
-              <Value>{codigo}</Value>
-            </Entry>
-          </Data>
-        </Command>
-      </REA-PI>
-    </REA-JET>
-    """
         self.enviar_xml(xml)
 
-
+    # ---------------------------------------------------------
+    # START CORRETO COM SUBSCRIBE
+    # ---------------------------------------------------------
     def start(self):
+        # SETJOB
         setjob = """<?xml version="1.0" encoding="UTF-8"?>
 <REA-JET>
   <REA-PI version="3.9">
@@ -95,6 +77,11 @@ class ComandosREA:
 """
         self.enviar_xml(setjob)
 
+        # 🔔 SUBSCRIÇÕES (ESSENCIAL)
+        self.subscribe_event("PRINTSTART", 0, 501)
+        self.subscribe_event("IMAGESTART", 0, 502)
+
+        # STARTJOB
         startjob = """<?xml version="1.0" encoding="UTF-8"?>
 <REA-JET>
   <REA-PI version="3.9">
@@ -107,12 +94,10 @@ class ComandosREA:
 </REA-JET>
 """
         self.enviar_xml(startjob)
-        print("✔ Job iniciado")
+        print("✔ Job iniciado com eventos subscritos")
 
-
+    # ---------------------------------------------------------
     def stop(self):
-        print("Enviando comando STOPJOB...")
-
         stopjob = """<?xml version="1.0" encoding="UTF-8"?>
 <REA-JET>
   <REA-PI version="3.9">
@@ -125,12 +110,4 @@ class ComandosREA:
 </REA-JET>
 """
         self.enviar_xml(stopjob)
-        print("✔ Processo de impressão finalizado.")
-
-    # ENCERRAR
-    # -------------------------------------------------------------------------
-    def sair(self):
-        print("🔌 Encerrando conexão com o controlador...")
-        self.conexao.desconectar()
-        print("Conexão encerrada.")
-        exit()
+        print("✔ Job finalizado")
