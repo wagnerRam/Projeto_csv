@@ -1,5 +1,6 @@
 from flask import Flask, render_template, jsonify, request, redirect
-import os, threading
+import os
+import threading
 
 from rea_connect.tratamento_csv import gerar_xml
 
@@ -11,7 +12,7 @@ app.comandos = None
 app.manager = None
 
 
-# -----------------------------------------
+# ===========================================================
 @app.route("/")
 def home():
     return redirect("/dashboard")
@@ -33,7 +34,7 @@ def camera_config():
 
 
 # ===========================================================
-# ETAPA 1 — APENAS RECEBER O CSV E GERAR O XML AUTOMATICAMENTE
+# ETAPA 1 — RECEBE CSV, GERA XML E CARREGA FILA
 # ===========================================================
 @app.route("/upload_csv", methods=["POST"])
 def upload_csv():
@@ -52,42 +53,68 @@ def upload_csv():
 
     print("📁 CSV salvo em:", caminho_csv)
 
-    # 🟢 Agora gerar automaticamente o XML + codigos_gerados.csv
     try:
-        caminho_xml = gerar_xml()
-        print("📄 XML gerado automaticamente em:", caminho_xml)
-        return jsonify({"status": "processado", "mensagem": "CSV processado e XML gerado!"})
+        caminho_xml, codigos = gerar_xml()
+
+        # 🔴 RESET TOTAL DO ESTADO
+        app.manager.enviados = codigos
+        app.manager.impressos.clear()
+        app.manager.indice = 0
+        app.manager.label_enviado = False   # <<<<<< ESSENCIAL
+
+        print(f"📦 {len(codigos)} códigos carregados no manager")
+
+        return jsonify({
+            "status": "processado",
+            "mensagem": f"CSV processado ({len(codigos)} códigos)"
+        })
+
     except Exception as e:
         print("Erro ao gerar XML:", e)
         return jsonify({"status": "erro", "mensagem": str(e)})
 
 
 # ===========================================================
-# ETAPA 2 — APENAS ENVIAR O XML PARA O CONTROLADOR
+# ETAPA 2 — ENVIA O LABEL PARA O CONTROLADOR (UMA ÚNICA VEZ)
 # ===========================================================
 @app.route("/send_to_rea", methods=["POST"])
 def send_to_rea():
-
     try:
-        caminho_xml = os.path.join("rea_connect", "codigo_xml", "conteudo_setlabelcontent.xml")
+        print("➡️ send_to_rea acionado")
 
-        if not os.path.exists(caminho_xml):
-            return jsonify({"status": "erro", "mensagem": "Nenhum XML gerado! Envie o CSV primeiro."})
+        if app.manager.codigos_enviados_ao_rea:
+            print("⛔ Códigos já enviados. Ignorando.")
+            return jsonify({"status": "ignorado"})
 
-        with open(caminho_xml, "r", encoding="utf-8") as f:
-            xml_pronto = f.read()
+        caminho = os.path.join(
+            "rea_connect", "codigo_xml", "conteudo_setlabelcontent.xml"
+        )
 
-        ok = app.comandos.enviar_xml(xml_pronto)
+        if not os.path.exists(caminho):
+            return jsonify({"status": "erro", "mensagem": "XML não encontrado"})
 
-        return jsonify({"status": "enviado" if ok else "erro"})
+        with open(caminho, "r", encoding="utf-8") as f:
+            xml = f.read()
+
+        print("📤 Enviando SETLABELCONTENT")
+        app.comandos.enviar_xml(xml)
+
+        print("📤 Enviando ADDLABELCONTENT (códigos)")
+        for codigo in app.manager.enviados:
+            app.comandos.enviar_addlabelcontent(codigo)
+
+        app.manager.codigos_enviados_ao_rea = True
+        print("✅ ENVIO FINALIZADO COM SUCESSO")
+
+        return jsonify({"status": "enviado"})
 
     except Exception as e:
-        print("Erro ao enviar XML:", e)
+        print("❌ ERRO NO send_to_rea:", e)
         return jsonify({"status": "erro", "mensagem": str(e)})
 
 
 # ===========================================================
-# OUTROS COMANDOS (start, stop, info)
+# CONEXÃO COM CONTROLADOR
 # ===========================================================
 @app.route("/connect", methods=["POST"])
 def connect():
@@ -109,8 +136,8 @@ def connect():
             })
 
         app.conexao.iniciar_recebimento()
+        app.ip_conectado = ip
 
-        app.ip_conectado = ip 
         return jsonify({"status": "ok", "mensagem": "Controlador conectado!"})
 
     except Exception as e:
@@ -118,7 +145,9 @@ def connect():
         return jsonify({"status": "erro", "mensagem": str(e)})
 
 
-
+# ===========================================================
+# START / STOP — APENAS HABILITA IMPRESSÃO
+# ===========================================================
 @app.route("/start", methods=["POST"])
 def start_job():
     try:
@@ -136,16 +165,27 @@ def stop_job():
     except Exception as e:
         return jsonify({"status": "erro", "mensagem": str(e)})
 
+
+# ===========================================================
+# CÂMERA
+# ===========================================================
 @app.route("/capturar", methods=["POST"])
 def capturar():
     try:
         from rea_connect.captura_qr import iniciar_camera
-        threading.Thread(target=iniciar_camera, args=(app.manager.receber_camera,), daemon=True).start()
+        threading.Thread(
+            target=iniciar_camera,
+            args=(app.manager.receber_camera,),
+            daemon=True
+        ).start()
         return jsonify({"status": "captura_iniciada"})
     except Exception as e:
-        print("Erro ao iniciar captura:", e)
         return jsonify({"status": "erro", "mensagem": str(e)}), 500
 
+
+# ===========================================================
+# INFO
+# ===========================================================
 @app.route("/info", methods=["POST"])
 def obter_info():
     try:
@@ -156,20 +196,22 @@ def obter_info():
 
 
 # ===========================================================
+# STATUS REALTIME
+# ===========================================================
 @app.route("/api/estado")
 def estado_realtime():
     return jsonify({
         "status": "conectado" if app.manager.conexao.conectado else "desconectado",
         "ip": getattr(app, "ip_conectado", ""),
+        "label_enviado": app.manager.label_enviado,
         "enviados": app.manager.enviados,
         "impressos": app.manager.impressos,
-        "lidos": app.manager.lidos,         
+        "lidos": app.manager.lidos,
         "lido": app.manager.codigo_lido
     })
 
 
-
-
+# ===========================================================
 @app.route("/shutdown", methods=["POST", "GET"])
 def shutdown():
     threading.Timer(1.0, lambda: os._exit(0)).start()

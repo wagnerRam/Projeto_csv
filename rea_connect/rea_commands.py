@@ -1,101 +1,132 @@
-from rea_connect.messages import montar_mensagem
-from rea_connect.tratamento_csv import gerar_xml
 
+from rea_connect.messages import montar_mensagem
+import pandas as pd
+import os
 
 class ComandosREA:
     def __init__(self, conexao, manager=None):
-        self.conexao = conexao          # objeto ConexaoREA
-        self.manager = manager          # REAManager (será injetado no main)
-    
-
-    # -------------------------------------------------------------------------
-    # ENVIO XML PADRÃO
-    # -------------------------------------------------------------------------
+        self.conexao = conexao
+        self.manager = manager
     def enviar_xml(self, xml):
-        """Envia XML sem esperar resposta (REA envia eventos assíncronos)."""
         try:
             self.conexao.socket.sendall(montar_mensagem(xml))
             print("XML enviado ao controlador.")
             return True
         except Exception as e:
             print(f"Erro ao enviar XML: {e}")
-            self.conexao.conectado = False
-            self.conexao.reconectar()
             return False
 
+    # ---------------------------------------------------------
+    # ENVIA TODOS OS CÓDIGOS VIA ADDLABELCONTENT
+    # ---------------------------------------------------------
+    def enviar_codigos(self):
+        caminho = os.path.join("rea_connect", "codigos", "codigos_gerados.csv")
 
-    # -------------------------------------------------------------------------
-    # STARTJOB
-    # -------------------------------------------------------------------------
+        if not os.path.exists(caminho):
+            print("❌ codigos_gerados.csv não encontrado")
+            return
+
+        df = pd.read_csv(caminho, sep=";")
+
+        for codigo in df["CODIGO"]:
+            xml = f"""<?xml version="1.0" encoding="UTF-8"?>
+<REA-JET>
+  <REA-PI version="3.9">
+    <Command name="ADDLABELCONTENT" id="200">
+      <Data>
+        <Entry>
+          <Reference>
+            <Job>0</Job>
+            <Group>Front</Group>
+            <Object>codigo_csv</Object>
+            <Content>Texto_1</Content>
+          </Reference>
+          <Value>{codigo}</Value>
+        </Entry>
+      </Data>
+    </Command>
+  </REA-PI>
+</REA-JET>
+"""
+            ok = self.enviar_xml(xml)
+            if ok and self.manager:
+                self.manager.enviados.append(codigo)
+
+        print("✔ Todos os códigos enviados ao buffer do REA")
+
+    # ---------------------------------------------------------
+    
+    def enviar_addlabelcontent(self, codigo):
+        xml = f"""<?xml version="1.0" encoding="UTF-8"?>
+    <REA-JET>
+      <REA-PI version="3.9">
+        <Command name="ADDLABELCONTENT" id="10">
+          <Data>
+            <Entry>
+              <Reference>
+                <Job>0</Job>
+                <Group>Front</Group>
+                <Object>codigo_csv</Object>
+                <Content>Texto_1</Content>
+              </Reference>
+              <Value>{codigo}</Value>
+            </Entry>
+          </Data>
+        </Command>
+      </REA-PI>
+    </REA-JET>
+    """
+        self.enviar_xml(xml)
+
+
     def start(self):
-        print("Iniciando processo de impressão...")
-
-        setjob = """
+        setjob = """<?xml version="1.0" encoding="UTF-8"?>
 <REA-JET>
   <REA-PI version="3.9">
     <Command name="SETJOB" id="10">
-      <Data><Job id="0"/></Data>
+      <Data>
+        <Job>
+          <Name>codigo_csv</Name>
+        </Job>
+      </Data>
     </Command>
   </REA-PI>
-</REA-JET>"""
+</REA-JET>
+"""
         self.enviar_xml(setjob)
 
-        startjob = """
+        startjob = """<?xml version="1.0" encoding="UTF-8"?>
 <REA-JET>
   <REA-PI version="3.9">
     <Command name="STARTJOB" id="1">
-      <Data><Job id="0"/></Data>
+      <Data>
+        <Job id="0"/>
+      </Data>
     </Command>
   </REA-PI>
-</REA-JET>"""
+</REA-JET>
+"""
         self.enviar_xml(startjob)
+        print("✔ Job iniciado")
 
-        print("✔ Impressão iniciada no REA-PI.")
 
-
-    # -------------------------------------------------------------------------
-    # STOPJOB
-    # -------------------------------------------------------------------------
     def stop(self):
         print("Enviando comando STOPJOB...")
 
-        stopjob = """
+        stopjob = """<?xml version="1.0" encoding="UTF-8"?>
 <REA-JET>
   <REA-PI version="3.9">
     <Command name="STOPJOB" id="2">
-      <Data><Job id="0"/></Data>
+      <Data>
+        <Job id="0"/>
+      </Data>
     </Command>
   </REA-PI>
-</REA-JET>"""
+</REA-JET>
+"""
         self.enviar_xml(stopjob)
-
         print("✔ Processo de impressão finalizado.")
 
-
-    # -------------------------------------------------------------------------
-    # INFO
-    # -------------------------------------------------------------------------
-    def info(self):
-        info = """
-<REA-JET>
-  <REA-PI version="3.9">
-    <Command name="GETDEVICEINFO" id="5"/>
-  </REA-PI>
-</REA-JET>"""
-        self.enviar_xml(info)
-
-
-    # -------------------------------------------------------------------------
-    # ENVIO DE CSV → GERA XML → ENVIA PARA REA
-    # -------------------------------------------------------------------------
-    def enviar_csv(self):
-        print("Gerando XML do CSV...")
-        xml_codigos = gerar_xml()
-        self.enviar_xml(xml_codigos)
-        print("✔ Códigos enviados ao REA-PI.")
-
-
-    # -------------------------------------------------------------------------
     # ENCERRAR
     # -------------------------------------------------------------------------
     def sair(self):
