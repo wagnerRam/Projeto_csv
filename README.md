@@ -22,3 +22,14 @@ https://realpython.com/python-sockets/?utm_source=chatgpt.com
 Use o tutorial escrito para entender mais profundamente as funções principais (bind, listen, accept, connect, send, recv)
 
 
+webserver 
+
+https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-ii-templates
+
+https://realpython.com/tutorials/flask/
+
+http://flask.palletsprojects.com/en/latest/
+
+https://github.com/plotly/dash-sample-apps
+
+
