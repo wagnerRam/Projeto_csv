@@ -21,7 +21,7 @@ def _obter_url_camera():
             return f"http://{ip}:4747/video"
     else:
         print("⚠️ ip_camera.txt não encontrado. Usando IP padrão 192.168.1.6")
-        return "http://192.168.1.153:4747/video"
+        return "http://192.168.1.178:4747/video"
 
 
 # ---------------------------------------------------------------------

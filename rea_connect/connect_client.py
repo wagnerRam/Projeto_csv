@@ -15,6 +15,7 @@ class ConexaoREA:
         self._lock = threading.Lock()
 
     # --------------------------------------------------------------
+    
     def conectar(self):
         try:
             if self.socket:
@@ -52,8 +53,9 @@ class ConexaoREA:
         except Exception as e:
             self.conectado = False
             print("Erro ao conectar:", e)
-
+    
     # --------------------------------------------------------------
+    
     def desconectar(self):
         try:
             if self.socket:
@@ -66,21 +68,92 @@ class ConexaoREA:
             pass
         self.socket = None
         self.conectado = False
-        print("🔌 Socket desconectado.")
+        print("Socket desconectado.")
+
 
     # --------------------------------------------------------------
+    
     def iniciar_recebimento(self):
         t = threading.Thread(target=self._loop_receber, daemon=True)
         t.start()
 
     # --------------------------------------------------------------
+    
+    def sinalizar_falha(self, motivo="falha desconhecida"):
+        """
+        Central de tratamento de falhas de comunicação.
+        """
+
+        # Proteção contra múltiplas chamadas
+        if not self.conectado:
+            return
+
+        print(f"[FALHA DE CONEXÃO] {motivo}")
+
+        # Atualiza estado
+        self.conectado = False
+
+        # Fecha socket
+        try:
+            if self.socket:
+                try:
+                    self.socket.shutdown(socket.SHUT_RDWR)
+                except Exception:
+                    pass
+                self.socket.close()
+        except Exception:
+            pass
+        finally:
+            self.socket = None
+
+        #reconexão automática em thread separada
+        threading.Thread(
+            target=self._loop_reconectar,
+            daemon=True
+        ).start()
+
+    # --------------------------------------------------------------
+    
+    def _loop_reconectar(self):
+        """
+        Thread responsável por tentar reconectar com backoff progressivo.
+        """
+        tentativas = 0
+        atrasos = [1, 3, 5, 10]  # segundos
+
+        print("🔄 Iniciando rotina de reconexão automática...")
+
+        while not self.conectado:
+            atraso = atrasos[min(tentativas, len(atrasos) - 1)]
+            print(f"🔄 Tentativa de reconexão em {atraso}s...")
+            time.sleep(atraso)
+
+            try:
+                self.conectar()
+
+                if self.conectado:
+                    print("Reconexão realizada com sucesso!")
+                    self.iniciar_recebimento()
+                    return
+
+            except Exception as e:
+                print(f"Falha ao reconectar: {e}")
+
+            tentativas += 1
+
+        print("Rotina de reconexão encerrada.")
+
+    # --------------------------------------------------------------
+    
     def _loop_receber(self):
         buffer = b""
         while True:
             try:
                 dados = self.socket.recv(4096)
+                
                 if not dados:
-                    continue
+                    self.sinalizar_falha("recv retornou vazio (conexão encerrada)")
+                    break
 
                 buffer += dados
 
@@ -92,14 +165,12 @@ class ConexaoREA:
 
                         texto = bloco.decode("utf-8", errors="ignore")
 
-                        # 🔧 remove Content-Length e qualquer lixo antes do XML
                         inicio = texto.find("<")
                         if inicio == -1:
                             continue
 
                         xml_limpo = texto[inicio:]
 
-                        # ✅ grava XML limpo no buffer compartilhado
                         with self._lock:
                             self.buffer.append(xml_limpo)
 
@@ -107,11 +178,14 @@ class ConexaoREA:
 
             except Exception as e:
                 print("Erro recebendo dados:", e)
+                self.sinalizar_falha(f"Erro no recv: {e}")     
                 break
 
     # --------------------------------------------------------------
+    
     def obter_mensagem(self):
         with self._lock:
             if self.buffer:
                 return self.buffer.pop(0)
             return None
+

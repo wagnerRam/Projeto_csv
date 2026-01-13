@@ -20,9 +20,9 @@ class REAManager:
         # =====================================================
         # FILAS
         # =====================================================
-        self.enviados = []     # vem do CSV
-        self.impressos = []    # IMAGESTART
-        self.lidos = []        # câmera
+        self.enviados = []   
+        self.impressos = []  
+        self.lidos = []      
         self.codigo_lido = None
 
         self.indice = 0
@@ -123,7 +123,7 @@ class REAManager:
             return
 
     # =====================================================
-    # EVENTO IMAGESTART (ÚNICO CONTADOR)
+    # EVENTO IMAGESTART
     # =====================================================
     def _evento_imagestart(self):
         with self._lock:

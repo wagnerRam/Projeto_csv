@@ -4,6 +4,7 @@ from lxml import etree
 import unicodedata
 
 # === CONFIGURAÇÕES DE PASTAS ===
+
 BASE_DIR = os.path.dirname(__file__)
 caminho_codigos = os.path.join(BASE_DIR, 'csv_bruto', 'csv_recebido.csv')
 pasta_saida = os.path.join(BASE_DIR, 'codigo_xml')
@@ -51,11 +52,10 @@ def gerar_xml():
     etree.SubElement(elemento_referencia, "Group").text = "Front"
     etree.SubElement(elemento_referencia, "Object").text = "codigo_csv"
 
-    # ✅ OBRIGATÓRIO — nome do campo existente no layout
     etree.SubElement(elemento_referencia, "Content").text = "Texto_1"
 
     # ======================================================
-    # LISTA DE CÓDIGOS (USADA PELO ADDLABELCONTENT)
+    # LISTA DE CÓDIGOS 
     # ======================================================
     codigos_limpos = []
     for codigo in coluna.dropna():
@@ -66,6 +66,7 @@ def gerar_xml():
     # ======================================================
     # SALVAR XML DE TEMPLATE
     # ======================================================
+    
     xml_gerado = etree.tostring(
         elemento_raiz,
         pretty_print=True,
@@ -80,6 +81,7 @@ def gerar_xml():
     # ======================================================
     # SALVAR CSV AUXILIAR DE CÓDIGOS
     # ======================================================
+    
     arquivo_csv = os.path.join(pasta_codigos, "codigos_gerados.csv")
     pd.DataFrame({"CODIGO": codigos_limpos}).to_csv(
         arquivo_csv, sep=';', index=False, encoding="utf-8"

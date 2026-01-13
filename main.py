@@ -21,7 +21,7 @@ def main():
     HOST = "169.254.9.228"
     PORT = 22171
 
-    # Criar objetos (não conectar ainda!)
+    # Criar objetos
     conexao = ConexaoREA(HOST, PORT)
     comandos = ComandosREA(conexao)
     manager = REAManager(conexao, comandos)

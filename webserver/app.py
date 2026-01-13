@@ -6,7 +6,6 @@ from rea_connect.tratamento_csv import gerar_xml
 
 app = Flask(__name__)
 
-# Objetos injetados pelo main.py
 app.conexao = None
 app.comandos = None
 app.manager = None
@@ -36,6 +35,7 @@ def camera_config():
 # ===========================================================
 # ETAPA 1 — RECEBE CSV, GERA XML E CARREGA FILA
 # ===========================================================
+
 @app.route("/upload_csv", methods=["POST"])
 def upload_csv():
 
@@ -56,11 +56,10 @@ def upload_csv():
     try:
         caminho_xml, codigos = gerar_xml()
 
-        # 🔴 RESET TOTAL DO ESTADO
         app.manager.enviados = codigos
         app.manager.impressos.clear()
         app.manager.indice = 0
-        app.manager.label_enviado = False   # <<<<<< ESSENCIAL
+        app.manager.label_enviado = False
 
         print(f"📦 {len(codigos)} códigos carregados no manager")
 
@@ -77,6 +76,7 @@ def upload_csv():
 # ===========================================================
 # ETAPA 2 — ENVIA O LABEL PARA O CONTROLADOR (UMA ÚNICA VEZ)
 # ===========================================================
+
 @app.route("/send_to_rea", methods=["POST"])
 def send_to_rea():
     try:
@@ -116,6 +116,7 @@ def send_to_rea():
 # ===========================================================
 # CONEXÃO COM CONTROLADOR
 # ===========================================================
+
 @app.route("/connect", methods=["POST"])
 def connect():
     ip = request.form.get("ip")
@@ -148,6 +149,7 @@ def connect():
 # ===========================================================
 # START / STOP — APENAS HABILITA IMPRESSÃO
 # ===========================================================
+
 @app.route("/start", methods=["POST"])
 def start_job():
     try:
@@ -169,6 +171,7 @@ def stop_job():
 # ===========================================================
 # CÂMERA
 # ===========================================================
+
 @app.route("/capturar", methods=["POST"])
 def capturar():
     try:
@@ -186,6 +189,7 @@ def capturar():
 # ===========================================================
 # INFO
 # ===========================================================
+
 @app.route("/info", methods=["POST"])
 def obter_info():
     try:
@@ -198,6 +202,7 @@ def obter_info():
 # ===========================================================
 # STATUS REALTIME
 # ===========================================================
+
 @app.route("/api/estado")
 def estado_realtime():
     return jsonify({
