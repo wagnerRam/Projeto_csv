@@ -11,7 +11,6 @@ app.comandos = None
 app.manager = None
 
 
-# ===========================================================
 @app.route("/")
 def home():
     return redirect("/dashboard")
@@ -51,7 +50,7 @@ def upload_csv():
     os.makedirs(os.path.dirname(caminho_csv), exist_ok=True)
     arquivo.save(caminho_csv)
 
-    print("📁 CSV salvo em:", caminho_csv)
+    print("CSV salvo em:", caminho_csv)
 
     try:
         caminho_xml, codigos = gerar_xml()
@@ -61,7 +60,7 @@ def upload_csv():
         app.manager.indice = 0
         app.manager.label_enviado = False
 
-        print(f"📦 {len(codigos)} códigos carregados no manager")
+        print(f"{len(codigos)} códigos carregados no manager")
 
         return jsonify({
             "status": "processado",
@@ -80,10 +79,10 @@ def upload_csv():
 @app.route("/send_to_rea", methods=["POST"])
 def send_to_rea():
     try:
-        print("➡️ send_to_rea acionado")
+        print("send_to_rea acionado")
 
         if app.manager.codigos_enviados_ao_rea:
-            print("⛔ Códigos já enviados. Ignorando.")
+            print("Códigos já enviados. Ignorando.")
             return jsonify({"status": "ignorado"})
 
         caminho = os.path.join(
@@ -96,20 +95,20 @@ def send_to_rea():
         with open(caminho, "r", encoding="utf-8") as f:
             xml = f.read()
 
-        print("📤 Enviando SETLABELCONTENT")
+        print("Enviando SETLABELCONTENT")
         app.comandos.enviar_xml(xml)
 
-        print("📤 Enviando ADDLABELCONTENT (códigos)")
+        print("Enviando ADDLABELCONTENT (códigos)")
         for codigo in app.manager.enviados:
             app.comandos.enviar_addlabelcontent(codigo)
 
         app.manager.codigos_enviados_ao_rea = True
-        print("✅ ENVIO FINALIZADO COM SUCESSO")
+        print("ENVIO FINALIZADO COM SUCESSO")
 
         return jsonify({"status": "enviado"})
 
     except Exception as e:
-        print("❌ ERRO NO send_to_rea:", e)
+        print("ERRO NO send_to_rea:", e)
         return jsonify({"status": "erro", "mensagem": str(e)})
 
 
@@ -121,7 +120,7 @@ def send_to_rea():
 def connect():
     ip = request.form.get("ip")
 
-    print(f"🔌 Conectando ao REA-PI em {ip}")
+    print(f"Conectando ao REA-PI em {ip}")
 
     try:
         if app.conexao.socket:
@@ -216,7 +215,6 @@ def estado_realtime():
     })
 
 
-# ===========================================================
 @app.route("/shutdown", methods=["POST", "GET"])
 def shutdown():
     threading.Timer(1.0, lambda: os._exit(0)).start()

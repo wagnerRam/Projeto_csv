@@ -26,18 +26,15 @@ def main():
     comandos = ComandosREA(conexao)
     manager = REAManager(conexao, comandos)
 
-    print("✔ Objetos REA criados. Conexão via interface web.")
+    print("Objetos REA criados. Conexão via interface web.")
 
-    # Injetar no Flask
     app.conexao = conexao
     app.comandos = comandos
     app.manager = manager
 
-    # Iniciar webserver
     thread_web = threading.Thread(target=iniciar_web, daemon=True)
     thread_web.start()
 
-    # Iniciar câmera
     # thread_camera = threading.Thread(
     #     target=iniciar_camera, args=(manager.receber_camera,), daemon=True
     # )

@@ -90,7 +90,6 @@ def gerar_xml():
     print(f"✔ XML de template gerado em: {arquivo_xml}")
     print(f"✔ CSV de códigos gerados salvo em: {arquivo_csv}")
 
-    # retorna caminho do XML + lista de códigos
     return arquivo_xml, codigos_limpos
 
 

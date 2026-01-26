@@ -1,0 +1,90 @@
+
+[TX]
+
+<REA-JET>
+  <REA-PI>
+    <VersionSelect>
+      <Version>3.9</Version>
+    </VersionSelect>
+  </REA-PI>
+</REA-JET>
+
+
+[TX]
+
+<REA-JET>
+  <REA-PI>
+    <Command name="SETJOB">
+      <Job>0</Job>
+    </Command>
+  </REA-PI>
+</REA-JET>
+
+
+[TX]
+
+<REA-JET>
+  <REA-PI>
+    <Command name="STARTJOB"/>
+  </REA-PI>
+</REA-JET>
+
+
+[TX]
+
+<REA-JET>
+  <REA-PI>
+    <Subscribe>
+      <Event>IMAGESTART</Event>
+    </Subscribe>
+  </REA-PI>
+</REA-JET>
+
+
+[RX]
+Content-Length: 206
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="" id=""><Data/></Command><Status><Domain>103</Domain><Code>70</Code><Message>Unknown REA-PI version not supported</Message></Status></REA-PI></REA-JET>
+
+[RX]
+
+Content-Length: 206
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="" id=""><Data/></Command><Status><Domain>103</Domain><Code>70</Code><Message>Unknown REA-PI version not supported</Message></Status></REA-PI></REA-JET>
+
+[RX]
+
+Content-Length: 206
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="" id=""><Data/></Command><Status><Domain>103</Domain><Code>70</Code><Message>Unknown REA-PI version not supported</Message></Status></REA-PI></REA-JET>
+
+[TX]
+
+<REA-JET>
+  <REA-PI version="3.9">
+    <Command name="ADDLABELCONTENT">
+      <Data>
+        <Entry>
+          <Reference>
+            <Job>0</Job>
+            <Group>Front</Group>
+            <Object>texto_variavel</Object>
+            <Content>Text_1</Content>
+          </Reference>
+          <Value>000001</Value>
+        </Entry>
+      </Data>
+    </Command>
+  </REA-PI>
+</REA-JET>
+
+
+[RX]
+
+Content-Length: 247
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="ADDLABELCONTENT" id=""><Data/></Command><Status><Domain>101</Domain><Code>90</Code><Message>At least one object content referenced is not a content buffer</Message></Status></REA-PI></REA-JET>

@@ -1,0 +1,41 @@
+
+[TX]
+
+<REA-JET>
+  <REA-PI>
+    <VersionSelect>
+      <Version>3.9</Version>
+    </VersionSelect>
+  </REA-PI>
+</REA-JET>
+
+
+[TX]
+
+<REA-JET>
+  <REA-PI>
+    <Command name="SETJOB">
+      <Job>teste_de_comunicacao.job</Job>
+    </Command>
+  </REA-PI>
+</REA-JET>
+
+
+[TX]
+
+<REA-JET>
+  <REA-PI version="3.9">
+    <Command name="SETLABELCONTENT">
+      <Data>
+        <Entry>
+          <Reference>
+            <Object>texto_variavel</Object>
+            <Content>Text_1</Content>
+          </Reference>
+          <Value>000001</Value>
+        </Entry>
+      </Data>
+    </Command>
+  </REA-PI>
+</REA-JET>
+

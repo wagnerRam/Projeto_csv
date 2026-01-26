@@ -1,0 +1,62 @@
+
+[TX]
+
+<REA-JET>
+  <REA-PI>
+    <VersionSelect>
+      <Version>3.9</Version>
+    </VersionSelect>
+  </REA-PI>
+</REA-JET>
+
+
+[TX]
+
+<REA-JET>
+  <REA-PI>
+    <Command name="SETJOB">
+      <Job>0</Job>
+    </Command>
+  </REA-PI>
+</REA-JET>
+
+
+[TX]
+
+<REA-JET>
+  <REA-PI>
+    <Command name="STARTJOB"/>
+  </REA-PI>
+</REA-JET>
+
+
+[TX]
+
+<REA-JET>
+  <REA-PI>
+    <Subscribe>
+      <Event>IMAGESTART</Event>
+    </Subscribe>
+  </REA-PI>
+</REA-JET>
+
+
+[RX]
+Content-Length: 206
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="" id=""><Data/></Command><Status><Domain>103</Domain><Code>70</Code><Message>Unknown REA-PI version not supported</Message></Status></REA-PI></REA-JET>
+
+[RX]
+
+Content-Length: 206
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="" id=""><Data/></Command><Status><Domain>103</Domain><Code>70</Code><Message>Unknown REA-PI version not supported</Message></Status></REA-PI></REA-JET>
+
+[RX]
+
+Content-Length: 206
+
+<?xml version="1.0"?>
+<REA-JET><REA-PI><Command name="" id=""><Data/></Command><Status><Domain>103</Domain><Code>70</Code><Message>Unknown REA-PI version not supported</Message></Status></REA-PI></REA-JET>

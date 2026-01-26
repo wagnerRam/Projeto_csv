@@ -46,7 +46,6 @@ class REAManager:
         self._lock = Lock()
         self.debug_log = debug_log
 
-        # thread de recebimento
         self._iniciar_loop()
 
     # =====================================================
@@ -163,9 +162,9 @@ class REAManager:
                 return
 
             if self.impressos[-1] == self.codigo_lido:
-                print("✔ OK – leitura corresponde")
+                print("OK – leitura corresponde")
             else:
-                print("❌ ERRO – leitura diferente")
+                print("ERRO – leitura diferente")
 
     # =====================================================
     # CALLBACK PARA DASHBOARD
@@ -214,4 +213,4 @@ class REAManager:
             encoding="utf-8"
         )
 
-        print(f"📄 Relatório atualizado: {self.arquivo_relatorio}")
+        print(f"Relatório atualizado: {self.arquivo_relatorio}")

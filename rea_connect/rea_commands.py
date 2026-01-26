@@ -6,7 +6,6 @@ class ComandosREA:
         self.conexao = conexao
         self.manager = manager
 
-    # ---------------------------------------------------------
     def enviar_xml(self, xml):
         try:
             self.conexao.socket.sendall(montar_mensagem(xml))
@@ -34,7 +33,6 @@ class ComandosREA:
 """
         self.enviar_xml(xml)
 
-    # ---------------------------------------------------------
     def enviar_addlabelcontent(self, codigo):
         xml = f"""<?xml version="1.0" encoding="UTF-8"?>
 <REA-JET>
@@ -77,7 +75,6 @@ class ComandosREA:
 """
         self.enviar_xml(setjob)
 
-        # 🔔 SUBSCRIÇÕES (ESSENCIAL)
         self.subscribe_event("PRINTSTART", 0, 501)
         self.subscribe_event("IMAGESTART", 0, 502)
 
@@ -94,9 +91,8 @@ class ComandosREA:
 </REA-JET>
 """
         self.enviar_xml(startjob)
-        print("✔ Job iniciado com eventos subscritos")
+        print("Job iniciado com eventos subscritos")
 
-    # ---------------------------------------------------------
     def stop(self):
         stopjob = """<?xml version="1.0" encoding="UTF-8"?>
 <REA-JET>
@@ -110,4 +106,4 @@ class ComandosREA:
 </REA-JET>
 """
         self.enviar_xml(stopjob)
-        print("✔ Job finalizado")
+        print("Job finalizado")
