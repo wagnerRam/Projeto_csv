@@ -29,7 +29,7 @@ def _erro(mensagem, status=400):
 
 
 @app.errorhandler(RequestEntityTooLarge)
-def arquivo_muito_grande(_erro):
+def arquivo_muito_grande(error):
     return _erro("Arquivo excede o limite permitido de 10 MB.", 413)
 
 
