@@ -146,8 +146,6 @@ def reconnect():
     ip = app.ip_conectado or app.conexao.host
     if not ip:
         return _erro("Informe o IP do controlador antes de reconectar.")
-    request.form = request.form.copy()
-    request.form = request.form
     try:
         app.conexao.desconectar()
         app.conexao.host = ip
@@ -167,7 +165,8 @@ def start_job():
     if not _componentes_prontos() or not app.conexao.conectado:
         return _erro("Conecte-se ao controlador antes de iniciar.", 409)
     try:
-        app.comandos.start()
+        if not app.comandos.start():
+            return _erro("O controlador não confirmou o envio do comando de início.", 502)
         return jsonify({"status": "start_ok", "mensagem": "Comando de início enviado."})
     except Exception:
         app.logger.exception("Erro ao iniciar job")
@@ -179,7 +178,8 @@ def stop_job():
     if not _componentes_prontos() or not app.conexao.conectado:
         return _erro("Controlador desconectado.", 409)
     try:
-        app.comandos.stop()
+        if not app.comandos.stop():
+            return _erro("Não foi possível enviar o comando de parada.", 502)
         return jsonify({"status": "stop_ok", "mensagem": "Comando de parada enviado."})
     except Exception:
         app.logger.exception("Erro ao parar job")
