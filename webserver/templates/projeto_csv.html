@@ -140,11 +140,16 @@
 
     const fd = new FormData();
     fd.append("arquivo", csvFile);
+    fd.append("coluna", document.getElementById("coluna").value.trim());
 
     fetch("/upload_csv", { method: "POST", body: fd })
       .then(r => r.json())
       .then(j => updateStatus(j.mensagem))
       .catch(() => updateStatus("Erro ao enviar CSV."));
+  });
+
+  document.getElementById("btnComparar").addEventListener("click", () => {
+    sendRequest("/comparar");
   });
 
   document.getElementById("btnEnviarXML").addEventListener("click", () => {
