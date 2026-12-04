@@ -48,7 +48,7 @@ class ComandosREA:
         ET.SubElement(referencia, "Object").text = "codigo_csv"
         ET.SubElement(referencia, "Content").text = "Texto_1"
         ET.SubElement(entry, "Value").text = str(codigo)
-        xml = ET.tostring(raiz, encoding="unicode", xml_declaration=True)
+        xml = '<?xml version="1.0" encoding="UTF-8"?>\\n' + ET.tostring(raiz, encoding="unicode")
         return self.enviar_xml(xml)
 
     def start(self):
