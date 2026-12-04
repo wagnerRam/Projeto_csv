@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Configuração da câmera{% endblock %}
+
+{% block content %}
+<div class="container-fluid">
+  <h2 class="mb-4">Configuração da câmera</h2>
+  <div class="card shadow-sm border-0">
+    <div class="card-body">
+      <p class="text-muted">A captura de QR Code é iniciada pela tela de controle. Configure o endereço do stream no arquivo local <code>.env</code>, usando a variável <code>CAMERA_URL</code>.</p>
+      <div class="alert alert-info mb-0">
+        Exemplo: <code>CAMERA_URL=http://192.168.0.10:4747/video</code>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
