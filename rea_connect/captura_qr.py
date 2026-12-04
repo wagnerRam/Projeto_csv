@@ -2,6 +2,7 @@ import cv2
 from pyzbar import pyzbar
 import os
 import threading
+import os
 
 # ---------------------------------------------------------------------
 # CONFIGURAÇÕES
@@ -14,6 +15,9 @@ ARQUIVO_IP = os.path.join(BASE_DIR, "ip_camera.txt")
 # FUNÇÃO PARA PEGAR URL DA CÂMERA
 # ---------------------------------------------------------------------
 def _obter_url_camera():
+    url_configurada = os.getenv("CAMERA_URL", "").strip()
+    if url_configurada:
+        return url_configurada
     if os.path.exists(ARQUIVO_IP):
         with open(ARQUIVO_IP, "r") as f:
             ip = f.read().strip()
