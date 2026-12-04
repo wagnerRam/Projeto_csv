@@ -1,161 +1,109 @@
-# Projeto CSV – Comunicação TCP/IP com REA-PI em Python
+# Sistema de Automação Industrial
 
-Este projeto tem como objetivo estudar e implementar a comunicação TCP/IP em Python com o controlador REA-PI, realizando o envio de dados provenientes de um arquivo CSV para impressão, além do monitoramento de eventos retornados pelo controlador.
+Aplicação em Python para preparar filas de códigos a partir de arquivos CSV, comunicar-se com um controlador industrial por TCP/IP e acompanhar o processo de impressão e validação por QR Code.
 
-O foco principal do projeto é compreender o funcionamento de sockets TCP, troca de mensagens XML, controle de conexão, envio sequencial de dados e integração com um webserver para operação e monitoramento.
+## Funcionalidades
 
----
+- Importação e validação de arquivos CSV.
+- Identificação da coluna que contém os códigos (automática ou informada pelo operador).
+- Geração de template XML e preparação da fila sequencial.
+- Comunicação TCP/IP com controlador industrial.
+- Envio de comandos e acompanhamento de eventos.
+- Captura de QR Codes por câmera.
+- Dashboard web para acompanhar códigos enviados, impressos e lidos.
+- Geração de relatório local de comparação.
 
-## Objetivo do Projeto
+## Tecnologias
 
-- Implementar comunicação TCP/IP em Python utilizando sockets
-- Enviar dados de um arquivo CSV para o controlador REA-PI
-- Gerar mensagens XML no padrão REA-JET
-- Enviar códigos de forma sequencial, evitando buffers únicos
-- Monitorar eventos de impressão retornados pelo controlador
-- Registrar logs e gerar relatórios para validação
-- Integrar uma interface web para controle e visualização
-
----
-
-## Tecnologias Utilizadas
-
-- Python 3
+- Python 3.10+
+- Flask
+- Pandas
+- lxml
 - Socket TCP/IP
+- OpenCV e Pyzbar
 - XML
-- Flask (webserver)
-- Pandas (leitura e tratamento de CSV)
-- OpenCV e Pyzbar (leitura de QR Code)
-- Threads para processamento assíncrono
+- Threads
 
----
+## Estrutura
 
-## Comunicação TCP/IP
+```text
+.
+├── main.py
+├── requirements.txt
+├── .env.example
+├── rea_connect/
+│   ├── captura_qr.py
+│   ├── connect_client.py
+│   ├── messages.py
+│   ├── rea_commands.py
+│   ├── rea_manager.py
+│   └── tratamento_csv.py
+└── webserver/
+    ├── app.py
+    └── templates/
+```
 
-A comunicação com o controlador REA-PI é realizada via socket TCP, seguindo o protocolo definido pelo fabricante.
+## Instalação
 
-### Principais conceitos abordados
+1. Crie e ative um ambiente virtual:
 
-- Conexão cliente/servidor
-- Handshake inicial
-- Envio de mensagens com Content-Length
-- Recebimento assíncrono de eventos
-- Reconexão em caso de falha de comunicação
-- Processamento de mensagens XML
+   ```bash
+   python -m venv .venv
+   ```
 
-### Funções e chamadas importantes estudadas
+   Windows:
 
-- `socket()`
-- `connect()`
-- `sendall()`
-- `recv()`
-- `shutdown()`
-- `close()`
+   ```powershell
+   .venv\\Scripts\\Activate.ps1
+   ```
 
----
+   Linux/macOS:
 
-## Processamento de CSV
+   ```bash
+   source .venv/bin/activate
+   ```
 
-O projeto lê um arquivo CSV contendo os códigos a serem impressos, localiza automaticamente a coluna correspondente ao código, normaliza os dados e gera:
+2. Instale as dependências:
 
-- Um XML de template no padrão `SETLABELCONTENT`
-- Uma lista de códigos para envio sequencial
-- Arquivos CSV auxiliares para controle e comparação
+   ```bash
+   pip install -r requirements.txt
+   ```
 
----
+3. Copie `.env.example` para `.env` e ajuste os endereços locais:
 
-## Envio Sequencial de Códigos
+   ```env
+   CONTROLLER_HOST=IP_DO_CONTROLADOR
+   CONTROLLER_PORT=22171
+   FLASK_HOST=127.0.0.1
+   FLASK_PORT=5000
+   CAMERA_URL=http://IP_DA_CAMERA:4747/video
+   ```
 
-Ao invés de enviar todos os códigos em um único buffer, o projeto envia cada código individualmente utilizando o comando `ADDLABELCONTENT`.
+4. Execute:
 
-Essa abordagem permite:
+   ```bash
+   python main.py
+   ```
 
-- Interromper o envio em caso de perda de conexão
-- Retomar o processo de forma controlada
-- Melhor rastreabilidade entre envio, impressão e leitura
-- Melhor tratamento de erros
+5. Acesse `http://127.0.0.1:5000`.
 
----
+## Uso básico
 
-## Monitoramento de Eventos do REA-PI
+1. Abra a página **Projeto CSV**.
+2. Informe o IP do controlador e conecte.
+3. Selecione um arquivo CSV. A coluna de códigos é identificada automaticamente quando contém a palavra "CODIGO"; caso contrário, informe o nome exato no campo correspondente.
+4. Processe o arquivo e confira a quantidade de códigos carregados.
+5. Envie a fila ao controlador e utilize os comandos de início/parada conforme o procedimento operacional do equipamento.
+6. Inicie a captura da câmera e acompanhe a validação no dashboard.
 
-O sistema recebe e processa eventos retornados pelo controlador, como:
+## Observações importantes
 
-- `IMAGESTART`
-- `PRINTSTART`
-- `PRINTEND`
-- `WARNING`
-- `ERROR`
-- `MESSAGE`
+- O sistema deve ser executado em uma estação autorizada e na mesma rede do controlador e da câmera.
+- Não publique arquivos CSV reais, códigos de produção, endereços IP internos, logs de comunicação ou configurações locais.
+- Os arquivos de execução são gerados localmente e estão excluídos do versionamento pelo `.gitignore`.
+- A comunicação com o equipamento precisa ser validada no ambiente físico antes de qualquer uso operacional.
+- A biblioteca Pyzbar pode exigir a instalação do componente nativo ZBar no sistema operacional.
 
-Esses eventos são utilizados para atualizar o estado interno do sistema e correlacionar os códigos enviados com os códigos efetivamente impressos.
+## Status
 
----
-
-## Leitura por Câmera e Validação
-
-O projeto integra uma câmera para leitura de QR Code, permitindo comparar o código impresso com o código lido fisicamente.
-
-O resultado da comparação é utilizado para:
-
-- Validação da impressão
-- Geração de relatórios
-- Identificação de falhas de leitura ou impressão
-
----
-
-## Relatórios e Logs
-
-O sistema gera automaticamente:
-
-- Logs de comunicação XML recebida
-- Relatórios CSV contendo:
-  - códigos enviados
-  - códigos impressos
-  - códigos lidos (SIM / NÃO)
-
-Esses arquivos permitem auditoria e análise do processo de impressão.
-
----
-
-## Webserver
-
-O projeto utiliza Flask para fornecer uma interface web que permite:
-
-- Upload do arquivo CSV
-- Conexão com o controlador REA-PI
-- Controle de início e parada do processo
-- Visualização do estado do sistema
-- Integração com a captura por câmera
-
----
-
-## Materiais de Estudo
-
-### Documentação e Tutoriais – TCP/IP e Sockets em Python
-
-**Vídeos**
-
-- https://www.youtube.com/watch?v=TTeObciriHg
-- https://www.youtube.com/watch?v=BlQbUV_W954
-- https://www.youtube.com/watch?v=2nfGscP2qWg
-- https://www.youtube.com/watch?v=VhhNlWdLPzA
-- https://www.youtube.com/watch?v=3QiPPX-KeSc
-- https://www.youtube.com/watch?v=7gek0eCnbHs
-
-**Playlist completa**
-
-- https://www.youtube.com/playlist?list=PLbSzIoFzr3Xn31hQ7lFrPgR8vYVYfxqex
-
-**Leitura técnica**
-
-- https://realpython.com/python-sockets/
-
----
-
-### Webserver e Dashboards
-
-- https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-ii-templates
-- https://realpython.com/tutorials/flask/
-- http://flask.palletsprojects.com/en/latest/
-- https://github.com/plotly/dash-sample-apps
+Projeto em evolução. As rotinas de interface, configuração e validação de CSV foram organizadas; a comunicação TCP/IP e o fluxo de impressão ainda exigem testes integrados com o controlador e a câmera.
