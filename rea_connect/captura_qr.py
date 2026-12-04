@@ -2,7 +2,6 @@ import cv2
 from pyzbar import pyzbar
 import os
 import threading
-import os
 
 # ---------------------------------------------------------------------
 # CONFIGURAÇÕES
@@ -22,9 +21,7 @@ def _obter_url_camera():
         with open(ARQUIVO_IP, "r") as f:
             ip = f.read().strip()
             return f"http://{ip}:4747/video"
-    else:
-        print("ip_camera.txt não encontrado. Usando IP padrão 192.168.1.6")
-        return "http://192.168.1.178:4747/video"
+    raise RuntimeError("Configure CAMERA_URL no arquivo .env ou informe o IP da câmera em ip_camera.txt.")
 
 
 # ---------------------------------------------------------------------
